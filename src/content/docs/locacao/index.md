@@ -30,6 +30,7 @@ quem contratou a Locação.
 | --- | --- |
 | Carregar e conferir os documentos do locatário | [Checklist documental](/locacao/checklist-documental/) |
 | Transformar a oportunidade no contrato | [Gerar o contrato a partir da oportunidade](/locacao/gerar-o-contrato-a-partir-da-oportunidade/) |
+| Gerar o PDF do contrato e do aditivo, com as cláusulas da imobiliária | [Emitir o contrato de locação e o aditivo](/locacao/emitir-o-contrato-e-o-aditivo/) |
 | Colher as assinaturas e começar a faturar | [Enviar o contrato para assinatura e ativar](/locacao/enviar-para-assinatura-e-ativar/) |
 
 ## Todo mês
