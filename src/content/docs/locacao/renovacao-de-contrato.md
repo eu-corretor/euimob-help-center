@@ -5,8 +5,8 @@ secao: locacao
 telas: [contratos-locacao]
 quem: [gestor]
 funcionalidade: locacao
-verificado_em: 2026-10-19
-versao_sistema: "19.0-2026.10"
+verificado_em: 2026-12-06
+versao_sistema: "19.0-2026.12"
 ---
 
 **Caminho:** Locação → Operação → **Contratos** → contrato **Ativo** → botão
@@ -35,10 +35,12 @@ versao_sistema: "19.0-2026.10"
    (o painel aponta garantia com data de fim vencida em contrato de pé)
 6. Aba **Aditivos** → **Adicionar linha** → nome, tipo (Alteração de valor,
    Alteração de prazo, Alteração de partes, Alteração de garantia ou Outro),
-   data e data de efeito, descrição
-7. Precisa de assinatura do aditivo? A assinatura eletrônica pela plataforma
-   só existe em **Rascunho** e **Em assinatura**. Colha a assinatura do
-   aditivo fora dela e anexe o PDF assinado no histórico do contrato
+   data e data de efeito, descrição. Salve o contrato
+7. Na linha do aditivo, botão **Emitir aditivo** → gera o termo aditivo em
+   PDF. Emita **depois** de mudar prazo, valor, partes ou garantia: o termo
+   descreve o contrato como ele está agora. Para colher as assinaturas pela
+   plataforma, use **Emitir e assinar**
+   ([Emitir o contrato de locação e o aditivo](/locacao/emitir-o-contrato-e-o-aditivo/))
 8. Botão **Ativar** → o contrato volta a **Ativo** e a emissão segue do ponto
    em que parou
 
@@ -58,6 +60,7 @@ versao_sistema: "19.0-2026.10"
 | --- | --- |
 | *O contrato … está em 'Em rescisão' e não pode ir para 'Em renovação'* | Há uma rescisão em andamento. Cancele a rescisão primeiro |
 | *Informe a garantia do contrato … antes de ativá-lo* | Aba Garantias → a garantia foi removida; adicione uma linha |
+| *Quem continua no contrato não se retira: …* | Em **Partes que se retiram** só entra quem saiu do contrato. Tire do contrato primeiro (grupo Partes) ou remova a pessoa da lista |
 | A fatura do mês não saiu | O contrato ficou em renovação na data da emissão. Clique em **Ativar** e depois em **Gerar fatura** |
 | Quero renovar com outro locatário ou outro proprietário | Não é renovação: [rescinda](/locacao/rescisao-e-termo-de-quitacao/) este contrato e gere um novo |
 
@@ -65,6 +68,7 @@ versao_sistema: "19.0-2026.10"
 
 | Para quê | Caminho |
 | --- | --- |
+| Trocar um locatário ou fiador durante o contrato | Aditivo do tipo **Alteração de partes**: [Emitir o contrato de locação e o aditivo](/locacao/emitir-o-contrato-e-o-aditivo/) |
 | Reajustar o valor pelo índice, sem renovar | [Reajuste do aluguel](/locacao/reajuste-do-aluguel/) |
 | Encerrar em vez de renovar | [Rescisão e termo de quitação](/locacao/rescisao-e-termo-de-quitacao/) |
 | Ver os contratos que vencem em breve | Locação → Operação → Contratos → filtro **Ativos** → clique no título da coluna **Fim** para ordenar. Contrato **Em renovação** sai do filtro Ativos |

@@ -5,8 +5,8 @@ secao: locacao
 telas: [pipeline, contratos-locacao]
 quem: [corretor]
 funcionalidade: locacao
-verificado_em: 2026-10-19
-versao_sistema: "19.0-2026.10"
+verificado_em: 2026-12-06
+versao_sistema: "19.0-2026.12"
 ---
 
 **Caminho:** CRM → Pipeline → oportunidade → botão **Gerar Contrato**
@@ -27,11 +27,14 @@ versao_sistema: "19.0-2026.10"
    com **Corretor** = responsável da oportunidade e **Aluguel** = valor de
    aluguel do imóvel
 3. Escolha o **Padrão de contrato** (grupo **Responsáveis**) → ele preenche
-   prazos, taxas, recorrência e rubricas
+   prazos, taxas, recorrência, rubricas e o **Modelo do contrato (PDF)**,
+   que você pode trocar. Em branco, o contrato sai no modelo padrão da
+   finalidade
 4. Grupo **Partes**: confira **Imóvel**, **Locatário**; acrescente
    **Corresponsáveis** e **Fiadores** se houver
 5. Grupo **Vigência**: **Início**, **Prazo (meses)** (o **Fim** é calculado),
-   **Finalidade**
+   **Finalidade**. Em contrato **Comercial** aparece **Atividade**: o que o
+   locatário vai exercer no imóvel
 6. Grupo **Responsáveis**: **Gestor da carteira** e **Corretor**
 7. Grupo **Valores**: digite o **Aluguel**. O **Total mensal** soma o aluguel
    às rubricas
@@ -40,6 +43,9 @@ versao_sistema: "19.0-2026.10"
 9. Aba **Garantias** → **Adicionar linha** → **Modalidade** (Fiador, Caução,
    Seguro fiança, Cessão fiduciária, Título de capitalização, CredPago ou Sem
    garantia), **Prestador**, **Número/apólice**, **Valor garantido**, vigência.
+   Preencha tudo o que a modalidade tem: o contrato impresso usa esses dados.
+   Com mais de uma linha, vale a de início mais recente; se alguma não tem
+   data, a última cadastrada.
    Abaixo, **Seguro incêndio**: **Seguradora**, **Apólice**, **Valor
    assegurado**, **Prêmio**, **Parcelas**, vigência
 10. Aba **Ocupantes** → quem mora no imóvel além do locatário (nome, documento,
@@ -47,13 +53,15 @@ versao_sistema: "19.0-2026.10"
 11. Aba **Faturamento** → confira **Dia do vencimento**, **Emitir com
     antecedência (dias)**, **Régua de cobrança**, **Dia do repasse**, **Índice
     de reajuste** e **Periodicidade do reajuste (meses)**
-12. Salve e siga para
-    [Enviar para assinatura e ativar](/locacao/enviar-para-assinatura-e-ativar/).
-    Contrato criado pelo botão **Novo** recebe o número ao salvar
+12. Salve. Contrato criado pelo botão **Novo** recebe o número ao salvar
+13. Para conferir o texto antes de assinar, botão **Emitir documento**
+    ([Emitir o contrato de locação e o aditivo](/locacao/emitir-o-contrato-e-o-aditivo/)). Depois siga
+    para
+    [Enviar para assinatura e ativar](/locacao/enviar-para-assinatura-e-ativar/)
 
 A aba **Proprietários** é só leitura: vem do cadastro do imóvel. A aba
 **Aditivos** fica para depois, quando o contrato mudar (valor, prazo, partes
-ou garantia).
+ou garantia): veja [Emitir o contrato de locação e o aditivo](/locacao/emitir-o-contrato-e-o-aditivo/).
 
 ## O que a plataforma faz sozinha
 

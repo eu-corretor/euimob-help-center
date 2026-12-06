@@ -5,8 +5,8 @@ secao: locacao
 telas: [proprietarios, padroes-contrato-locacao]
 quem: [gestor]
 funcionalidade: locacao
-verificado_em: 2026-10-19
-versao_sistema: "19.0-2026.10"
+verificado_em: 2026-12-06
+versao_sistema: "19.0-2026.12"
 ---
 
 **Caminho:** Locação → Cadastros → **Proprietários** · Locação → Cadastros →
@@ -43,7 +43,8 @@ faz onde editar: é o mesmo registro.
 2. Dê um nome que a equipe reconheça (*Residencial 30 meses*)
 3. Grupo **Contrato**: **Finalidade** (Residencial, Comercial ou Temporada),
    **Prazo (meses)**, **Primeira competência** (Proporcional aos dias ou Mês
-   cheio), **Declarar na DIMOB**
+   cheio), **Declarar na DIMOB**, **Modelo do contrato (PDF)** (as cláusulas
+   do contrato impresso; em branco, vale o modelo padrão da finalidade)
 4. Grupo **Taxas**: **Taxa de administração (%)**, **Taxa de intermediação (%)**,
    **Taxa bancária**
 5. Grupo **Recorrência**: **Recorrência** (Mensal ou Anual) e **A cada**,
@@ -71,6 +72,7 @@ rubrica **Aluguel** no padrão; a cobrança usa o campo **Aluguel** do contrato.
 | Quando | O que acontece |
 | --- | --- |
 | Você escolhe o **Padrão de contrato** num contrato | Copia todos os termos e as rubricas para o contrato. Depois disso, o que você mudar no contrato não volta para o padrão, e vice-versa |
+| Você deixa o **Modelo do contrato (PDF)** em branco | O contrato sai no modelo padrão da sua **Finalidade**: residencial, comercial ou temporada |
 | Você cria um padrão | Taxa, antecedência, condição, régua, dia do repasse, índice e periodicidade já vêm preenchidos das Configurações |
 | Você deixa a régua ou o índice em branco no padrão | O contrato que usar esse padrão fica **sem** régua ou **sem** índice: o padrão substitui tudo, inclusive os brancos. Preencha os dois |
 
@@ -89,4 +91,5 @@ rubrica **Aluguel** no padrão; a cobrança usa o campo **Aluguel** do contrato.
 | Cadastrar a pessoa antes | [Cadastrar um contato](/contatos/cadastrar-um-contato/) |
 | Ver os proprietários de um imóvel | Imóveis → abra o imóvel → quadro **Proprietários** |
 | Definir os padrões da imobiliária (taxa, dia do repasse, régua, índice) | [Configurações de Locação](/locacao/configuracoes-de-locacao/) |
+| Ver e editar as cláusulas dos contratos e aditivos | Locação → Cadastros → **Modelos de documento** · `/painel/locacao-modelos-documento` |
 | Usar o padrão num contrato | [Gerar o contrato a partir da oportunidade](/locacao/gerar-o-contrato-a-partir-da-oportunidade/) |
