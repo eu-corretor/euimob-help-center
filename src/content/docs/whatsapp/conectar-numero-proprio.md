@@ -69,11 +69,21 @@ Se o número foi desconectado pelo celular (em **Aparelhos conectados** →
 
 ## Desconectar o número
 
-1. Abra a conta → botão **Desconectar**
+Pelo Eu Imob:
+
+1. **WhatsApp → Configuração → Contas** → abra a conta → botão
+   **Desconectar**
 2. A conta passa para **Desconectada** e o número sai de **Aparelhos
    conectados** no celular
 
-Para voltar, clique em **Conectar** e leia um QR Code novo.
+Pelo celular:
+
+1. No WhatsApp, toque em **⋮** (três pontos), no canto superior direito
+2. Toque em **Aparelhos conectados**
+3. Toque na sessão do Eu Imob e depois em **Desconectar**
+
+O sistema percebe em alguns minutos. Para voltar, clique em **Conectar** e
+leia um QR Code novo.
 
 ## O que a plataforma faz sozinha
 
