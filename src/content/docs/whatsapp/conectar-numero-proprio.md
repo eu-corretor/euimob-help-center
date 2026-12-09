@@ -109,7 +109,8 @@ leia um QR Code novo.
 
 - **WhatsApp → Conversas**: as conversas do número conectado
 - **WhatsApp → Triagem**: números desconhecidos que escreveram e esperam
-  alguém decidir o que fazer
+  alguém decidir o que fazer. Veja
+  [Triagem do WhatsApp do corretor](/whatsapp/triagem/)
 - **Permitir campanhas por este número**, na própria conta: só o corretor dono
   do número liga. Envio em massa aumenta o risco de o WhatsApp bloquear o
   número

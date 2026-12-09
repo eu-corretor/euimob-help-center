@@ -20,6 +20,9 @@ normalmente.
 | Para quê | Guia |
 | --- | --- |
 | Ligar o WhatsApp do corretor pelo QR Code e reconectar quando cair | [Conectar o WhatsApp do corretor](/whatsapp/conectar-numero-proprio/) |
+| Decidir se um número desconhecido é cliente ou contato pessoal | [Triagem do WhatsApp do corretor](/whatsapp/triagem/) |
+| Trazer mensagens recentes que faltaram numa conversa | [Sincronizar uma conversa](/whatsapp/sincronizar-conversa/) |
 | Mandar mensagem a partir de um contato, imóvel ou oportunidade | [Enviar uma mensagem de WhatsApp](/whatsapp/enviar-uma-mensagem/) |
 | Mandar imóveis publicados para o cliente avaliar | [Enviar imóveis numa conversa](/whatsapp/enviar-imoveis-na-conversa/) |
+| Mandar a mesma mensagem para muitos contatos de uma vez | [Enviar uma campanha de WhatsApp](/whatsapp/enviar-campanha/) |
 | Montar textos prontos, como a apresentação do corretor | [Mensagens da equipe](/whatsapp/mensagens-da-equipe/) |
