@@ -1,0 +1,35 @@
+titulo: WhatsApp
+descricao: "Atender pelo WhatsApp sem sair do sistema: identificar o contato, abrir oportunidades e enviar imóveis na conversa; por último, conectar o número. Só para quem contratou o WhatsApp do corretor."
+ordem: 8
+quem: [corretor, gestor]
+opcional: true
+# Cada aula é um vídeo do Treinamento. `guia` é o guia escrito relacionado
+# (opcional); `video` é o slug em src/content/videos (sem ele, a aula fica fora do site até ter vídeo).
+aulas:
+  - slug: identificar-contato-pela-conversa
+    titulo: "Identificar um contato pela conversa"
+    descricao: "Nas informações do contato da conversa, clicar em Identificar contato e criar um contato novo pelo nome ou vincular o número a um que já existe. O histórico fica no contato certo."
+    video: whatsapp-identificar-contato
+  - slug: criar-oportunidade-pela-conversa
+    titulo: "Criar uma oportunidade pela conversa"
+    descricao: "Ver todas as oportunidades do contato sem sair da conversa e abrir ali mesmo uma nova para ele."
+    video: whatsapp-criar-oportunidade
+  - slug: enviar-imoveis-pela-conversa
+    titulo: "Enviar imóveis pela conversa"
+    descricao: "No + da conversa, Enviar imóveis: escolher os imóveis e a oportunidade. O cliente recebe o link de cada imóvel no site (só vai imóvel publicado) e eles ficam em Imóveis de interesse na oportunidade."
+    video: whatsapp-enviar-imoveis
+  - slug: conectar-pelo-qr-code
+    titulo: "Conectar o WhatsApp pelo QR Code"
+    descricao: "Em Configurações > WhatsApp, criar a conta com nome, número, corretor responsável e o funil que recebe os leads das conversas, clicar em Conectar e ler o QR Code com o WhatsApp do celular."
+    guia: whatsapp/conectar-numero-proprio
+    video: whatsapp-conectar-qr-code
+  - slug: verificar-a-conexao
+    titulo: "Verificar a conexão do WhatsApp"
+    descricao: "Os quatro estágios da conexão (desconectada, falha, conectada e aguardando o QR Code), o botão Verificar status e o Enviar teste, que manda uma mensagem para o próprio número para conferir em Mensagens."
+    guia: whatsapp/conectar-numero-proprio
+    video: whatsapp-status-da-conexao
+  - slug: desconectar-o-numero
+    titulo: "Desconectar o WhatsApp"
+    descricao: "As duas formas de desconectar: pelo botão Desconectar na conta, na plataforma, ou no celular, em Dispositivos conectados, na sessão da Eu Imob."
+    guia: whatsapp/conectar-numero-proprio
+    video: whatsapp-desconectar-numero
