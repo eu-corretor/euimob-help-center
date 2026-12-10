@@ -69,11 +69,21 @@ Se o número foi desconectado pelo celular (em **Aparelhos conectados** →
 
 ## Desconectar o número
 
-1. Abra a conta → botão **Desconectar**
+Pelo Eu Imob:
+
+1. **WhatsApp → Configuração → Contas** → abra a conta → botão
+   **Desconectar**
 2. A conta passa para **Desconectada** e o número sai de **Aparelhos
    conectados** no celular
 
-Para voltar, clique em **Conectar** e leia um QR Code novo.
+Pelo celular:
+
+1. No WhatsApp, toque em **⋮** (três pontos), no canto superior direito
+2. Toque em **Aparelhos conectados**
+3. Toque na sessão do Eu Imob e depois em **Desconectar**
+
+O sistema percebe em alguns minutos. Para voltar, clique em **Conectar** e
+leia um QR Code novo.
 
 ## O que a plataforma faz sozinha
 
@@ -99,7 +109,8 @@ Para voltar, clique em **Conectar** e leia um QR Code novo.
 
 - **WhatsApp → Conversas**: as conversas do número conectado
 - **WhatsApp → Triagem**: números desconhecidos que escreveram e esperam
-  alguém decidir o que fazer
+  alguém decidir o que fazer. Veja
+  [Triagem do WhatsApp do corretor](/whatsapp/triagem/)
 - **Permitir campanhas por este número**, na própria conta: só o corretor dono
   do número liga. Envio em massa aumenta o risco de o WhatsApp bloquear o
   número
