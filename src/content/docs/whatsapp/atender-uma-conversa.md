@@ -69,7 +69,9 @@ sem filtro.
 4. Para mandar imóveis, clique em **+** → **Enviar imóveis**. Veja
    [Enviar imóveis numa conversa](/whatsapp/enviar-imoveis-na-conversa/)
 
-A mensagem sai do número por onde a conversa é atendida.
+A mensagem sai do WhatsApp de quem atende a conversa. Numa conversa
+transferida, sai do número do corretor que passou a atender, nunca do de quem
+atendia antes. Veja [Transferir um atendimento](/whatsapp/transferir-atendimento/).
 
 ## O painel Informações do contato
 
@@ -109,6 +111,8 @@ pessoa.
 | *Não foi possível carregar o contexto desta conversa.* | Feche e abra o painel de novo. Se repetir, recarregue a tela |
 | *Identifique o contato antes de buscar a foto.* | Clique em **Identificar contato** no painel |
 | A conversa de um cliente não aparece na lista | Ela é atendida por outro corretor. Veja [Quem vê as conversas de WhatsApp](/whatsapp/quem-ve-as-conversas/) |
+| *As respostas deste atendimento saem do WhatsApp pessoal de ..., que não está conectado. ...* | A conversa foi transferida para esse corretor. Ele conecta o WhatsApp dele e a resposta passa a sair por lá |
+| *... atende este cliente, mas não tem WhatsApp pessoal cadastrado. ...* | O corretor que atende não tem WhatsApp cadastrado. Ele conecta um número, ou o gestor transfere a conversa para outro corretor |
 
 ## Caminhos relacionados
 

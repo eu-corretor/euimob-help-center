@@ -74,6 +74,7 @@ Não. No número da imobiliária, o botão não traz nada.
 | Mensagem | O que fazer |
 | --- | --- |
 | *Não foi possível sincronizar o WhatsApp: ...* | Confira se o número está **Conectado** em **WhatsApp → Configuração → Contas** e tente de novo em alguns minutos. Se repetir, fale com o suporte |
+| *Há um envio em andamento nesta conversa. Tente sincronizar de novo em instantes.* | Uma mensagem ainda está saindo. Espere alguns segundos e clique em **Sincronizar conversa** de novo |
 | O botão não aparece | A conversa ainda não tem contato. Clique em **Identificar contato** no mesmo painel |
 
 ## Caminhos relacionados

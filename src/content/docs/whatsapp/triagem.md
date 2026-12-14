@@ -45,10 +45,13 @@ Pela tela de Triagem:
 1. **WhatsApp → Triagem** → abra o número pendente
 2. Leia a **Prévia da mensagem** para saber quem é
 3. Clique em **Resolver**. Abre a janela **Identificar contato**
-4. Em **O que fazer**, escolha:
+4. Se a janela mostra **Contatos candidatos**, o sistema achou cadastro com
+   esse número. Confira se é a pessoa certa antes de escolher. Em **O que
+   fazer**, escolha:
    - **Criar um contato**: digite o **Nome do contato**. O número já vai
      preenchido
-   - **Vincular a um contato existente**: escolha o **Contato**
+   - **Vincular a um contato existente**: escolha o **Contato**. Se for um dos
+     candidatos, escolha ele
 5. Deixe **Abrir lead no funil** marcado para criar a oportunidade junto. Se
    ainda não é uma negociação, desmarque
 6. Clique em **Confirmar**
@@ -94,8 +97,9 @@ as mais recentes, identifique o contato e use
 | --- | --- |
 | Um número desconhecido escreve | A conversa aparece em **Conversas** sem contato, e o número entra na triagem |
 | O número tem mais de um contato e ainda não tem conversa aberta | A mensagem fica retida na triagem e só entra numa conversa depois que você resolver |
-| Alguém cadastra um contato com o número enquanto ele está na triagem | A triagem se resolve sozinha e passa para **Vinculado** |
+| Alguém da imobiliária cadastra um contato com o número enquanto ele está na triagem | O contato aparece em **Contatos candidatos**, como sugestão. A triagem continua **Pendente** até você confirmar em **Resolver** |
 | Alguém cadastra um segundo contato com o mesmo número | O motivo muda para **Mais de um contato com o mesmo número** |
+| O telefone de um contato candidato muda ou o contato é apagado | Ele sai dos **Contatos candidatos** |
 | Você marca **Abrir lead no funil** | A oportunidade é criada com a mensagem na descrição, e o rodízio da imobiliária escolhe o corretor |
 
 ## Se der errado

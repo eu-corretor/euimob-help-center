@@ -21,8 +21,11 @@ versao_sistema: "19.0-2026.12"
 ## Antes de começar
 
 - O corretor de destino precisa ter o WhatsApp liberado no usuário dele.
-- Para as respostas saírem do número do corretor de destino, o WhatsApp dele
-  precisa estar **Conectado**. Senão, elas continuam saindo do número atual.
+- Se a conversa está no WhatsApp de um corretor, o corretor de destino precisa
+  ter o WhatsApp dele cadastrado. Senão, a transferência é recusada.
+- As respostas passam a sair do número do corretor de destino. Se o WhatsApp
+  dele não estiver **Conectado**, ninguém responde a conversa pelo sistema até
+  ele conectar.
 - O corretor só transfere as conversas que ele atende. O gestor transfere
   também as dos outros, desde que a conversa apareça na lista dele.
 
@@ -44,6 +47,8 @@ versao_sistema: "19.0-2026.12"
 | A oportunidade está marcada | O corretor da oportunidade passa a ser o de destino |
 | A oportunidade foi ganha | Ela aparece desmarcada e não vai junto: o negócio fechado continua com quem fechou |
 | O corretor de destino tem o WhatsApp conectado | As respostas passam a sair do número dele |
+| O WhatsApp do corretor de destino está desconectado | A conversa espera por ele. Quando ele conectar, a primeira resposta já sai do número dele, sem transferir de novo |
+| Quem atendia antes tenta responder | Não consegue: a conversa não responde mais pelo número dele |
 | O cliente responde no número antigo | A mensagem continua chegando na mesma conversa |
 | A transferência termina | Fica uma nota interna na conversa com quem passou, para quem, a troca de número e o motivo. O cliente não vê a nota |
 
@@ -64,7 +69,9 @@ de apresentação.
 | *... não tem acesso ao WhatsApp e não conseguiria responder ao cliente. ...* | Peça ao gestor para liberar o WhatsApp no usuário do corretor de destino e tente de novo |
 | *O corretor escolhido não pertence a esta imobiliária.* | Escolha um corretor da sua imobiliária |
 | *Você só pode alterar os atendimentos sob sua responsabilidade.* | A conversa é de outro corretor. Peça a ele ou ao gestor |
-| As respostas continuam saindo do número antigo | O WhatsApp do corretor de destino não estava conectado. Ele conecta o número e alguém transfere de novo |
+| *... não tem WhatsApp pessoal cadastrado. Cadastre o número antes de transferir este atendimento.* | O corretor de destino precisa conectar o WhatsApp dele antes. Veja [Conectar o WhatsApp do corretor](/whatsapp/conectar-numero-proprio/) |
+| *As respostas deste atendimento saem do WhatsApp pessoal de ..., que não está conectado. Conecte o número para responder ao cliente.* | O corretor que atende agora conecta o WhatsApp dele. A próxima resposta já sai do número dele |
+| *... atende este cliente, mas não tem WhatsApp pessoal cadastrado. Cadastre o número dele ou transfira o atendimento para quem possa responder.* | A conversa foi transferida para quem não tem WhatsApp cadastrado. Ele conecta o número, ou o gestor transfere a conversa para outro corretor |
 
 ## Caminhos relacionados
 
