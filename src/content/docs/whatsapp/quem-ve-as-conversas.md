@@ -89,5 +89,7 @@ conversa para quem passa a atender.
 
 - [Atender uma conversa de WhatsApp](/whatsapp/atender-uma-conversa/)
 - [Transferir um atendimento](/whatsapp/transferir-atendimento/)
+- [Quem vê as conversas do número da imobiliária](/whatsapp/quem-ve-o-numero-da-imobiliaria/)
+- [O que cada um pode fazer no WhatsApp do corretor](/whatsapp/permissoes-do-whatsapp-do-corretor/)
 - [Conectar o WhatsApp do corretor](/whatsapp/conectar-numero-proprio/):
   desconectar o número

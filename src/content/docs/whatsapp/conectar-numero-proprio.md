@@ -5,8 +5,8 @@ secao: whatsapp
 telas: [contas-whatsapp]
 quem: [corretor, gestor]
 funcionalidade: whatsapp_waha
-verificado_em: 2026-11-09
-versao_sistema: "19.0-2026.11"
+verificado_em: 2026-12-15
+versao_sistema: "19.0-2026.12"
 ---
 
 **Caminho:** WhatsApp → Configuração → **Contas**
@@ -24,15 +24,16 @@ versao_sistema: "19.0-2026.11"
 - A imobiliária precisa ter o **WhatsApp do corretor** contratado.
 - Tenha o celular com o WhatsApp do número que vai ser conectado. A leitura do
   QR Code é feita por ele.
-- Cada número pessoal pertence a um corretor só. Para outro corretor, crie
-  outra conta.
+- Cada número pessoal pertence a um corretor só: você só cria e vê a conta do
+  seu próprio número. Para outro corretor, ele cria a conta dele.
 
 ## Passo a passo
 
 1. **WhatsApp → Configuração → Contas** → botão **Novo** (se a conta ainda não
    existir)
-2. Preencha **Nome** (por exemplo, *WhatsApp da Ana*), **Escopo** = **Pessoal**,
-   **Número** e **Corretor**. Salve
+2. Preencha **Nome** (por exemplo, *WhatsApp da Ana*) e **Número**. Confira
+   se **Tipo de conexão** está em **Não Oficial** (já vem assim). Em
+   **Corretor**, escolha você mesmo. Salve
 3. Clique em **Conectar**. A janela **Conectar WhatsApp** se abre com
    *Preparando a conexão* e, em poucos segundos, mostra o QR Code
 4. No celular, abra o WhatsApp → **Aparelhos conectados** → **Conectar um
@@ -89,8 +90,10 @@ leia um QR Code novo.
 
 | Quando | O que acontece |
 | --- | --- |
-| O número sai do ar | O corretor recebe o aviso *A sessão de WhatsApp saiu do ar*, e as mensagens que ele enviar pelo sistema ficam **retidas** |
-| O número volta | As mensagens retidas saem na ordem, e cada conversa recebe a nota *Sem captura de mensagens entre ... e ...*: o que o cliente escreveu nesse intervalo pode não ter chegado ao sistema |
+| O número sai do ar | As mensagens que você enviar pelo sistema ficam **retidas** até ele voltar |
+| O número fica fora do ar por 10 minutos ou mais | Você recebe o aviso *A sessão de WhatsApp saiu do ar* |
+| O número volta | As mensagens retidas saem na ordem, e o sistema busca sozinho as mensagens que os clientes mandaram enquanto ele estava fora |
+| O número volta depois de 10 minutos ou mais fora | Cada conversa também recebe a nota *Sem captura de mensagens entre ... e ...*. Se faltar alguma mensagem, use **Sincronizar conversa**. Veja [Sincronizar uma conversa](/whatsapp/sincronizar-conversa/) |
 | O número fica fora do ar por mais de 2 horas | O gestor da imobiliária também é avisado |
 | Você clica em **Enviar teste** | O sistema manda *Conexão com o sistema confirmada.* para o próprio número, para você ver chegar no celular |
 
