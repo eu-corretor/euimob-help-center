@@ -32,9 +32,11 @@ versao_sistema: "19.0-2026.12"
    contrato, com o **Contrato de locação** anexado
 4. Aba **Documentos** → confira o PDF. É o último contrato emitido. Se ainda
    não havia nenhum, ou se algum dado impresso mudou depois da emissão, a
-   plataforma gera um novo no modelo padrão, com as mesmas testemunhas.
-   Cláusulas ajustadas à mão na emissão anterior não se repetem: emita de novo
-   se precisar delas
+   plataforma gera um novo no modelo padrão, com as mesmas testemunhas (ou sem
+   testemunhas, se a emissão anterior saiu sem). Sem nenhuma emissão anterior,
+   o contrato sai com dois espaços de testemunha em branco: para tirá-los ou
+   escolher quem assina, emita antes. Cláusulas ajustadas à mão na emissão
+   anterior não se repetem: emita de novo se precisar delas
 5. Aba **Assinantes** → confira a lista: proprietários, locatário e
    corresponsáveis, cada um com o cônjuge quando casado, o representante legal
    da imobiliária e as testemunhas escolhidas na emissão. Fiadores só entram
@@ -80,7 +82,7 @@ histórico e clique em **Ativar**.
 | *A caução em dinheiro não pode passar de 3 aluguéis …* | Aba Garantias → reduza o **Valor garantido** da caução |
 | *A locação para temporada não pode passar de 90 dias …* | Grupo Vigência → ajuste **Início** e **Prazo (meses)** ou **Fim** |
 | Não vejo **Solicitar Assinatura Eletrônica** | Você não tem acesso à Assinatura Eletrônica, ou o contrato não está em Rascunho nem Em assinatura. Peça o acesso ao gestor |
-| *Escolha o provedor de assinatura antes de enviar* | Não há provedor cadastrado. O gestor cadastra em Assinatura Eletrônica → Configuração → Provedores · `/painel/provedores-assinatura` |
+| A lista de **Provedor** está vazia | Não há conta de assinatura ligada. O gestor liga a [ClickSign](/assinatura-eletronica/conectar-a-clicksign/) ou a [DocuSign](/assinatura-eletronica/conectar-a-docusign/) · `/painel/provedores-assinatura` |
 | *O contato … não tem e-mail* · *… precisa de nome e sobrenome para assinar* · *O nome do contato … tem números* | Abra o contato e corrija o e-mail ou o nome antes de enviar |
 
 ## Caminhos relacionados
@@ -90,6 +92,9 @@ histórico e clique em **Ativar**.
 | Ajustar cláusulas, escolher testemunhas ou só gerar o PDF | [Emitir o contrato de locação e o aditivo](/locacao/emitir-o-contrato-e-o-aditivo/) |
 | Ver todas as solicitações de assinatura | Assinatura Eletrônica → Documentos para Assinatura · `/painel/assinatura-eletronica` |
 | Reenviar o convite a quem não assinou | Abra a solicitação → **Reenviar Convite** |
+| A tela da solicitação, passo a passo | [Solicitar a assinatura de um documento](/assinatura-eletronica/solicitar-a-assinatura-de-um-documento/) |
+| As situações, cancelar e baixar o assinado | [Acompanhar uma solicitação de assinatura](/assinatura-eletronica/acompanhar-uma-solicitacao/) |
+| Ligar a conta da imobiliária no provedor | [Conectar a ClickSign](/assinatura-eletronica/conectar-a-clicksign/) ou [Conectar a DocuSign](/assinatura-eletronica/conectar-a-docusign/) |
 | Desistir do contrato antes de ativar | Botão **Cancelar** (só em Rascunho ou Em assinatura). **Voltar para rascunho** desfaz o cancelamento |
 | Mudar o contrato depois de ativo | [Renovação de contrato](/locacao/renovacao-de-contrato/) ou [Rescisão](/locacao/rescisao-e-termo-de-quitacao/) |
 | A primeira fatura | [Faturas mensais](/locacao/faturas-mensais/) |

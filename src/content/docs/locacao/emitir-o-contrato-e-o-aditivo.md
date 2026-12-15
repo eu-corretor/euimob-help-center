@@ -26,12 +26,15 @@ versao_sistema: "19.0-2026.12"
 1. Abra o contrato → botão **Emitir documento**
 2. **Modelo**: já vem o **Modelo do contrato (PDF)** do contrato. Sem ele, o
    modelo padrão da **Finalidade** (residencial, comercial ou temporada)
-3. **Cláusulas**: desmarque o que não deve sair neste contrato, arraste para
-   mudar a ordem ou adicione uma cláusula só para ele. As obrigatórias não
-   saem
-4. **Testemunhas**: até duas, contatos da imobiliária. Quem é parte do
-   contrato não pode ser testemunha
-5. Botão **Pré-visualizar** para conferir antes de numerar
+3. **Cláusulas**: o gestor pode desmarcar o que não deve sair neste contrato,
+   arrastar para mudar a ordem ou adicionar uma cláusula só para ele. As
+   obrigatórias não saem. Para os demais, a lista é só para conferir
+4. **Testemunhas**: marque **Incluir testemunhas** se o contrato vai ter.
+   Depois escolha até duas, contatos da imobiliária. Quem é parte do contrato
+   não pode ser testemunha. Com a caixa desmarcada, que é como ela vem, o
+   contrato sai sem testemunhas
+5. Botão **Pré-visualizar** para
+   [conferir antes de numerar](/documentos/pre-visualizar-um-documento/)
 6. Botão **Emitir**. Se faltar algum dado, a plataforma lista o que está vazio:
    preencha ali mesmo e clique em **Salvar e emitir**. O que você preencher
    fica salvo no cadastro
@@ -52,18 +55,20 @@ versao_sistema: "19.0-2026.12"
    locatário ou fiador que saiu. Ele aparece no termo e assina
 5. **Testemunhas**, **Pré-visualizar** e **Emitir**, como no contrato. Com
    acesso à Assinatura Eletrônica, **Emitir e assinar** já abre a solicitação
-   de assinatura do termo
+   de assinatura do termo. O aditivo emitido não entra no cartão
+   **Documentos** do contrato nem no histórico: ele fica na lista de todos
+   os documentos emitidos, no atalho `/painel/documentos-emitidos`
 
 ## Os modelos
 
 1. **Locação → Cadastros → Modelos de documento**
 2. A plataforma traz um modelo padrão de contrato para cada finalidade e um de
    aditivo para cada tipo. Eles não são editáveis
-3. Abra um deles → botão **Duplicar para editar** → a cópia é da imobiliária e
-   passa a ser a padrão dela para aquela finalidade ou tipo
-4. Edite o texto das cláusulas. Use `{{ variável }}` para inserir dados do
-   contrato; a lista das variáveis disponíveis aparece no próprio modelo
-5. Para usar um modelo só em alguns contratos, escolha-o no campo **Modelo do
+3. Para ter as cláusulas da imobiliária, duplique o modelo e edite a cópia.
+   O passo a passo, com as variáveis, está em
+   [Editar os modelos e as cláusulas](/documentos/editar-os-modelos-e-as-clausulas/).
+   A cópia passa a ser a padrão da imobiliária para aquela finalidade ou tipo
+4. Para usar um modelo só em alguns contratos, escolha-o no campo **Modelo do
    contrato (PDF)** do contrato ou do
    [padrão de contrato](/locacao/cadastrar-proprietario-e-padroes-de-contrato/)
 
@@ -100,4 +105,7 @@ versao_sistema: "19.0-2026.12"
 | Colher as assinaturas do contrato | [Enviar para assinatura e ativar](/locacao/enviar-para-assinatura-e-ativar/) |
 | Renovar o contrato com novo prazo e valor | [Renovação de contrato](/locacao/renovacao-de-contrato/) |
 | Escolher o modelo que os contratos novos herdam | [Cadastrar proprietário e padrões de contrato](/locacao/cadastrar-proprietario-e-padroes-de-contrato/) |
-| Ver todos os documentos já emitidos | Cartão **Documentos** no alto do contrato |
+| Ver os contratos já emitidos | Cartão **Documentos** no alto do contrato. Os aditivos não aparecem ali: use `/painel/documentos-emitidos` |
+| Ver o documento antes de numerar | [Pré-visualizar um documento antes de emitir](/documentos/pre-visualizar-um-documento/) |
+| Enviar para assinatura um documento emitido | [Enviar um documento para assinatura](/documentos/enviar-um-documento-para-assinatura/) |
+| Os outros documentos: autorizações, proposta, recibos | [Emitir um documento](/documentos/emitir-um-documento/) |

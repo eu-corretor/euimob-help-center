@@ -34,6 +34,12 @@ sendo escritos.
 9. Agendar uma visita *(em produção)*
 10. Mover no funil, marcar ganho e perdido *(em produção)*
 
+Os documentos do negócio:
+
+- [Emitir um documento](/documentos/emitir-um-documento/)
+- [Pré-visualizar um documento antes de emitir](/documentos/pre-visualizar-um-documento/)
+- [Enviar um documento para assinatura](/documentos/enviar-um-documento-para-assinatura/)
+
 Só para quem o gestor deu acesso à Locação:
 
 11. [Checklist documental: carregar e conferir](/locacao/checklist-documental/)

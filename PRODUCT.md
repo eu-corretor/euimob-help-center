@@ -34,7 +34,7 @@ Um guia = uma tarefa, escrito com os nomes exatos da tela, com caminho no menu e
 ## Capabilities and Constraints
 
 - Astro Starlight: busca offline (Pagefind), sidebar por seção, temas claro e escuro.
-- 15 seções = funcionalidades contratadas (Conta, Imóveis, CRM, Financeiro, Locação, Site, WhatsApp, Redes Sociais, Assinatura Eletrônica, Integrações, IA, Migração…).
+- 16 seções, quase todas uma funcionalidade contratada (Conta, Imóveis, CRM, Financeiro, Locação, Site, WhatsApp, Redes Sociais, Documentos, Assinatura Eletrônica, Integrações, IA, Migração…). Documentos é a exceção: reúne o que vale para os documentos do imóvel, da oportunidade e da locação.
 - O corpus da Clara e o `index.json` do botão "?" são gerados no build e não podem mudar de formato.
 - Tudo em pt-BR. Nunca nome interno de sistema, modelo ou campo.
 
