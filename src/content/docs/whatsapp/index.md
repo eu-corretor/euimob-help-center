@@ -28,6 +28,7 @@ normalmente.
 | Saber o que o gestor e os colegas podem ver e fazer com o seu número | [O que cada um pode fazer no WhatsApp do corretor](/whatsapp/permissoes-do-whatsapp-do-corretor/) |
 | Começar e responder conversas pelo WhatsApp oficial da imobiliária | [Conversar pelo número da imobiliária](/whatsapp/conversar-pelo-numero-da-imobiliaria/) |
 | Saber quem vê as conversas do número da imobiliária | [Quem vê as conversas do número da imobiliária](/whatsapp/quem-ve-o-numero-da-imobiliaria/) |
+| Deixar o assistente virtual atender o cliente no número da imobiliária | [Assistente virtual no WhatsApp da imobiliária](/whatsapp/assistente-virtual/) |
 | Trazer mensagens recentes que faltaram numa conversa | [Sincronizar uma conversa](/whatsapp/sincronizar-conversa/) |
 | Mandar mensagem a partir de um contato, imóvel ou oportunidade | [Enviar uma mensagem de WhatsApp](/whatsapp/enviar-uma-mensagem/) |
 | Mandar imóveis publicados para o cliente avaliar | [Enviar imóveis numa conversa](/whatsapp/enviar-imoveis-na-conversa/) |
