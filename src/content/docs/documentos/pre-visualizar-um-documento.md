@@ -50,8 +50,9 @@ vazio. Dali também dá para pré-visualizar:
 1. Preencha os dados na lista
 2. Botão **Pré-visualizar**. A prévia sai com o que você digitou
 3. Na prévia, **Emitir** grava os dados no cadastro e emite. **Voltar** leva à
-   tela inicial da emissão; ao clicar em **Emitir** ali, **Dados que faltam**
-   reabre com o que você já tinha digitado
+   tela inicial da emissão, com os dados digitados guardados: ao clicar em
+   **Emitir** ali, a plataforma emite direto se nada mais falta, e só reabre
+   **Dados que faltam** se alguma linha ficou em branco
 4. Se você cancelar depois da prévia, nada fica salvo no cadastro
 
 ## O que a plataforma faz sozinha
@@ -67,7 +68,7 @@ vazio. Dali também dá para pré-visualizar:
 | O que aparece | O que fazer |
 | --- | --- |
 | A prévia saiu com um campo em branco ou zerado | O dado está vazio no cadastro. Preencha no cadastro, ou clique em **Emitir** e preencha em **Dados que faltam** |
-| Uma recusa no lugar da prévia | A prévia confere as mesmas regras da emissão sobre cláusulas, testemunhas e cadastros de que o documento depende (proprietário, imóvel principal, corretor, parcelas). Veja a tabela de [Emitir um documento](/documentos/emitir-um-documento/) |
+| Uma recusa no lugar da prévia | A prévia confere as mesmas regras da emissão sobre cláusulas, testemunhas, as perguntas próprias do documento (como as garantias aceitas na autorização de locação) e os cadastros de que ele depende (proprietário, imóvel principal, corretor, parcelas). Veja a tabela de [Emitir um documento](/documentos/emitir-um-documento/) |
 | A prévia saiu com um dado errado | O dado está errado no cadastro. **Voltar** → **Cancelar** → corrija no cadastro e abra a emissão de novo |
 | Mandei a prévia e a pessoa quer assinar | A prévia não tem validade. Emita o documento e envie o PDF emitido |
 

@@ -82,7 +82,7 @@ histórico e clique em **Ativar**.
 | *A caução em dinheiro não pode passar de 3 aluguéis …* | Aba Garantias → reduza o **Valor garantido** da caução |
 | *A locação para temporada não pode passar de 90 dias …* | Grupo Vigência → ajuste **Início** e **Prazo (meses)** ou **Fim** |
 | Não vejo **Solicitar Assinatura Eletrônica** | Você não tem acesso à Assinatura Eletrônica, ou o contrato não está em Rascunho nem Em assinatura. Peça o acesso ao gestor |
-| *Escolha o provedor de assinatura antes de enviar* | Não há provedor cadastrado. O gestor cadastra em Assinatura Eletrônica → Configuração → Provedores · `/painel/provedores-assinatura` |
+| A lista de **Provedor** está vazia | Não há conta de assinatura ligada. O gestor liga a [ClickSign](/assinatura-eletronica/conectar-a-clicksign/) ou a [DocuSign](/assinatura-eletronica/conectar-a-docusign/) · `/painel/provedores-assinatura` |
 | *O contato … não tem e-mail* · *… precisa de nome e sobrenome para assinar* · *O nome do contato … tem números* | Abra o contato e corrija o e-mail ou o nome antes de enviar |
 
 ## Caminhos relacionados

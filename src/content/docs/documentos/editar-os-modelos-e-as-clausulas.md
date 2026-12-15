@@ -50,8 +50,9 @@ Para ter um segundo modelo do mesmo documento, abra o modelo da imobiliária →
 botão **Duplicar**. Só um pode ser o **Padrão**; o outro é escolhido no campo
 **Modelo**, na hora de emitir.
 
-Nos modelos de locação aparece o campo **Variante**: a finalidade do contrato
-(residencial, comercial, temporada) ou o tipo do aditivo. Ali o **Padrão** é
+Nos modelos de Contrato de locação e de Aditivo aparece o campo **Variante**:
+a finalidade do contrato (residencial, comercial, temporada) ou o tipo do
+aditivo. Ali o **Padrão** é
 um por variante.
 
 ## Passo a passo: editar as cláusulas

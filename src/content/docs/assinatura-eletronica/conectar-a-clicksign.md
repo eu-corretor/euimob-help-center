@@ -35,10 +35,12 @@ sidebar:
 3. **Provedor**: ClickSign
 4. **Prazo padrão (dias)**: o prazo que já vem sugerido em cada solicitação
    nova, de 1 a 90 dias. Quem envia pode mudar
-5. No alto, escolha a situação: **Produção** para valer, ou **Teste (sandbox)**
+5. No alto, escolha a situação. O provedor nasce **Desabilitado**, e assim
+   nada é testado. Escolha **Produção** para valer, ou **Teste (sandbox)**
    para experimentar
 6. **Token de acesso**: cole o token
-7. Salve. A plataforma testa o token na hora e mostra o resultado numa faixa
+7. Salve. A plataforma testa o token na hora. Token aceito ou recusado, o
+   resultado aparece numa faixa
    verde ou vermelha
 8. Confira **Credenciais**: **Válidas** quer dizer que está pronto para enviar
 9. Confira **Aviso automático**: preenchido, a ClickSign avisa a plataforma
@@ -72,7 +74,8 @@ produção, mude a situação e o token no mesmo cadastro.
 | --- | --- |
 | *A ClickSign recusou o token porque a conta ainda não tem o e-mail do usuário da API. No painel da ClickSign, abra Configurações → API, preencha o e-mail e tente de novo.* | Preencha o e-mail na ClickSign → volte → **Testar Conexão** |
 | **Credenciais** fica **Inválidas** | O token está errado, foi apagado na ClickSign ou é do outro ambiente (teste × produção). Gere outro e cole de novo |
-| **Credenciais** fica **Não verificadas** | A ClickSign não respondeu. O token não foi recusado: espere um pouco → **Testar Conexão** |
+| **Credenciais** fica **Não verificadas**, sem faixa, e não vejo **Testar Conexão** | O provedor está **Desabilitado**. Escolha **Teste (sandbox)** ou **Produção** no alto e salve |
+| **Credenciais** fica **Não verificadas**, com o provedor em teste ou produção | A ClickSign não respondeu. O token não foi recusado: espere um pouco → **Testar Conexão** |
 | *Token aceito, mas o aviso automático não foi registrado (…). As assinaturas serão conferidas uma vez por dia.* | Dá para enviar, mas a plataforma demora mais a saber quem assinou. Tente **Testar Conexão** de novo mais tarde |
 | *Esta imobiliária já tem este provedor configurado.* | Já existe um provedor ClickSign. Abra o que existe, em vez de criar outro |
 | *O prazo padrão deve ficar entre 1 e 90 dias.* | Ajuste o **Prazo padrão (dias)** |

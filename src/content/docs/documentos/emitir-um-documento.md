@@ -72,7 +72,8 @@ A Apresentação do imóvel é a única que não vai para assinatura.
 10. Para achar o documento depois: cartão **Documentos**, no alto do imóvel,
    da oportunidade, do contato ou do contrato → abra o documento → **Baixar
    PDF**. O aditivo de locação é a exceção: ele não entra no cartão do
-   contrato. Guarde o PDF baixado na emissão
+   contrato. Ache-o na lista de todos os documentos emitidos da imobiliária,
+   pelo atalho `/painel/documentos-emitidos`
 11. Para colher as assinaturas, siga para
     [Enviar um documento para assinatura](/documentos/enviar-um-documento-para-assinatura/)
 
@@ -86,7 +87,7 @@ A Apresentação do imóvel é a única que não vai para assinatura.
 | Recibo de comissão | Grupo **Pagamento da comissão**: **Data do pagamento** e **Forma de pagamento**, quando a comissão ainda não consta como paga |
 | Autorização de locação | Grupo **Autorização de locação**: **Padrão de contrato de locação**, **Inclui administração** e **Poderes para assinar o contrato de locação**. Em **Garantias aceitas**, as garantias que o proprietário aceita |
 | Ficha cadastral | Grupo **Ficha cadastral**: **Papel** de quem preenche e **Imóvel pretendido** |
-| Aditivo contratual | Grupo **Aditivo**: **Partes que se retiram**, no aditivo de alteração de partes |
+| Aditivo contratual | Grupo **Aditivo**: **Partes que se retiram**. Preencha quando o aditivo é de alteração de partes |
 
 Os outros documentos não perguntam nada além do modelo, das cláusulas e das
 testemunhas.
@@ -95,7 +96,7 @@ testemunhas.
 
 | Quando | O que acontece |
 | --- | --- |
-| Você emite | Numera o documento, numa sequência por tipo de documento que recomeça a cada ano, e guarda o PDF. O arquivo também fica no histórico do imóvel, da oportunidade, do contato ou do contrato |
+| Você emite | Numera o documento, numa sequência por tipo de documento que recomeça a cada ano, e guarda o PDF. O arquivo também fica no histórico do imóvel, da oportunidade, do contato ou do contrato. O aditivo de locação não entra no histórico do contrato |
 | Você emite a Ficha de visita com uma **Oportunidade** escolhida | Registra uma visita na oportunidade para cada imóvel da ficha. Imóvel que já tem visita daquela oportunidade no mesmo dia não ganha outra |
 | Você baixa o documento de novo | Entrega o mesmo PDF emitido, mesmo que o cadastro ou o modelo tenham mudado depois |
 | Uma parte é casada | Qualifica o cônjuge e põe o espaço de assinatura dele |
@@ -113,12 +114,12 @@ testemunhas.
 | *Defina o imóvel principal da oportunidade: os vendedores são os proprietários dele.* · *Cadastre os proprietários do imóvel principal: são eles os vendedores.* | Na oportunidade, escolha o imóvel principal. No imóvel, cadastre os proprietários |
 | *Defina o corretor da oportunidade: ele assina pela imobiliária.* | Preencha o corretor responsável pela oportunidade |
 | *Defina o contato da oportunidade ou a lista de compradores.* · *Os percentuais dos compradores somam …%. Eles precisam somar 100%.* | Acerte o cliente e os compradores na oportunidade |
-| *Informe até quando a proposta é válida.* | Proposta de compra → preencha **Validade da proposta** |
+| Um campo fica destacado em vermelho e a emissão não segue | É uma pergunta obrigatória do documento, como **Validade da proposta** na proposta de compra ou **Padrão de contrato de locação** na autorização de locação. Preencha e clique de novo |
 | *Cadastre as parcelas do negócio antes de emitir o contrato.* · *O total do pagamento (…) passa do preço (…)* · *O total do pagamento (…) não fecha com o preço (…)* | Contrato de compra e venda → acerte os valores na aba **Fechamento** da oportunidade |
 | *O valor recebido nas faturas de honorários (…) é diferente da comissão do negócio (…). Acerte a comissão ou as faturas antes de emitir o recibo.* | Recibo de comissão → confira a comissão da oportunidade e as [faturas de comissão](/financeiro/faturar-a-comissao/) |
-| *Escolha o padrão de contrato de locação.* · *Marque ao menos uma garantia aceita.* | Autorização de locação → preencha o grupo **Autorização de locação** e marque uma garantia em **Garantias aceitas**. Sem nenhum padrão na lista, o gestor [cadastra um](/locacao/cadastrar-proprietario-e-padroes-de-contrato/) |
+| *Marque ao menos uma garantia aceita.* | Autorização de locação → marque uma garantia em **Garantias aceitas**. Se a lista de **Padrão de contrato de locação** está vazia, o gestor [cadastra um](/locacao/cadastrar-proprietario-e-padroes-de-contrato/) |
 | *Preencha: …* | Ficou linha em branco em **Dados que faltam**. Preencha todas |
-| *Estas cláusulas são obrigatórias e não podem ser retiradas: …* | Marque de novo as cláusulas listadas |
+| *Estas cláusulas são obrigatórias e não podem ser retiradas: …* | Uma cláusula obrigatória foi excluída da lista. Escolha o **Modelo** de novo, ou feche e abra a emissão: a lista volta completa |
 | *Escolha pelo menos uma cláusula.* | O documento não sai sem cláusula. Marque ao menos uma |
 | *Cláusula "…": variável inexistente ou indisponível em …* | A cláusula escrita só para este documento usa uma variável que ele não tem. Veja [as variáveis](/documentos/editar-os-modelos-e-as-clausulas/) |
 | *Escolha no máximo 2 testemunhas.* | Deixe só duas |

@@ -48,8 +48,9 @@ Cada clique em **Emitir e assinar** ou em **Solicitar assinatura** cria uma
 solicitação nova, em **Rascunho**. Se desistir, exclua o rascunho, para ele
 não ficar na lista. O documento emitido continua valendo, com o número dele.
 
-O aditivo de locação não aparece no cartão **Documentos** do contrato: envie
-pelo **Emitir e assinar**, na hora de emitir.
+O aditivo de locação não aparece no cartão **Documentos** do contrato. Envie
+pelo **Emitir e assinar**, na hora de emitir, ou abra o aditivo já emitido
+pela lista de todos os documentos, no atalho `/painel/documentos-emitidos`.
 
 ## Quem já vem sugerido para assinar
 

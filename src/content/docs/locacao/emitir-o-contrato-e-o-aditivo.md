@@ -56,8 +56,8 @@ versao_sistema: "19.0-2026.12"
 5. **Testemunhas**, **Pré-visualizar** e **Emitir**, como no contrato. Com
    acesso à Assinatura Eletrônica, **Emitir e assinar** já abre a solicitação
    de assinatura do termo. O aditivo emitido não entra no cartão
-   **Documentos** do contrato nem no histórico: guarde o PDF baixado na
-   emissão
+   **Documentos** do contrato nem no histórico: ele fica na lista de todos
+   os documentos emitidos, no atalho `/painel/documentos-emitidos`
 
 ## Os modelos
 
@@ -105,6 +105,7 @@ versao_sistema: "19.0-2026.12"
 | Colher as assinaturas do contrato | [Enviar para assinatura e ativar](/locacao/enviar-para-assinatura-e-ativar/) |
 | Renovar o contrato com novo prazo e valor | [Renovação de contrato](/locacao/renovacao-de-contrato/) |
 | Escolher o modelo que os contratos novos herdam | [Cadastrar proprietário e padrões de contrato](/locacao/cadastrar-proprietario-e-padroes-de-contrato/) |
-| Ver os contratos já emitidos | Cartão **Documentos** no alto do contrato. Os aditivos não aparecem ali |
+| Ver os contratos já emitidos | Cartão **Documentos** no alto do contrato. Os aditivos não aparecem ali: use `/painel/documentos-emitidos` |
+| Ver o documento antes de numerar | [Pré-visualizar um documento antes de emitir](/documentos/pre-visualizar-um-documento/) |
 | Enviar para assinatura um documento emitido | [Enviar um documento para assinatura](/documentos/enviar-um-documento-para-assinatura/) |
 | Os outros documentos: autorizações, proposta, recibos | [Emitir um documento](/documentos/emitir-um-documento/) |
