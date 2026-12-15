@@ -31,12 +31,18 @@ sidebar:
 5. No alto, escolha a situação **antes** de conectar: **Produção** para valer,
    ou **Teste (sandbox)** para experimentar. Cada uma autoriza num servidor
    diferente da DocuSign
-6. Salve
+6. Salve. Aparece uma faixa vermelha com *Conecte a conta da imobiliária pelo
+   botão Conectar DocuSign.* e **Credenciais** fica **Inválidas**. É o
+   esperado: a conta ainda não foi conectada
 7. Botão **Conectar DocuSign**. A plataforma leva você à DocuSign
 8. Entre com a conta da imobiliária e autorize os envios. Em **Teste**, use a
    conta de desenvolvedor da DocuSign
 9. A DocuSign devolve você à tela do provedor. Confira **Conta DocuSign**, com
-   o nome da conta, e **Credenciais**: **Válidas**
+   o nome da conta, e **Credenciais**: **Válidas**. A faixa fica verde
+
+A imobiliária tem um provedor DocuSign só. Para passar de teste para
+produção, mude a situação no mesmo cadastro e conecte de novo, agora com a
+conta de produção.
 
 ## Teste ou produção
 
@@ -59,11 +65,12 @@ sidebar:
 
 | O que aparece | O que fazer |
 | --- | --- |
-| *Escolha Teste (sandbox) ou Produção antes de conectar: cada um autoriza num servidor diferente da DocuSign.* | O provedor está **Desabilitado**. Escolha a situação no alto e conecte de novo |
-| *Conectar a conta DocuSign é atribuição da gestão de assinatura.* | Só o gestor da Assinatura Eletrônica conecta |
+| Não vejo o botão **Conectar DocuSign** | O provedor está **Desabilitado**. Escolha **Teste (sandbox)** ou **Produção** no alto |
+| Não vejo o menu **Configuração** | Só o gestor da Assinatura Eletrônica conecta a conta |
+| *Esta imobiliária já tem este provedor configurado.* | Já existe um provedor DocuSign. Abra o que existe, em vez de criar outro |
 | *A conexão com a DocuSign ainda não foi habilitada pela plataforma. Fale com o suporte.* | A DocuSign ainda não está liberada. Fale com o suporte, ou use a [ClickSign](/assinatura-eletronica/conectar-a-clicksign/) |
-| Voltei da DocuSign e **Conta DocuSign** continua *Não conectada* | A autorização foi cancelada ou negada na DocuSign. Clique em **Conectar DocuSign** de novo e autorize |
-| Voltei da DocuSign com uma faixa vermelha | A DocuSign recusou a conexão: a faixa traz o motivo. Em geral, a conta usada não é a do ambiente escolhido (teste × produção) |
+| Voltei da DocuSign e a faixa vermelha ainda diz *Conecte a conta da imobiliária pelo botão Conectar DocuSign.* | A autorização foi cancelada ou negada na DocuSign. Clique em **Conectar DocuSign** de novo e autorize |
+| Voltei da DocuSign e a faixa vermelha traz outra mensagem | A DocuSign recusou a conexão: a faixa traz o motivo. Em geral, a conta usada não é a do ambiente escolhido (teste × produção) |
 | *Este provedor tem solicitações de assinatura registradas e não pode ser excluído. Use Desabilitar para impedir envios novos.* | Mude a situação para **Desabilitado**, no alto |
 
 ## Caminhos relacionados

@@ -52,22 +52,26 @@ assinantes, nem prazo. Para corrigir, cancele e crie outra.
 | --- | --- |
 | Você anexa uma imagem | Transforma em PDF |
 | Você envia | Guarda o nome, o e-mail, o telefone e o CPF de cada assinante como estavam no cadastro naquele momento. Mudar o contato depois não muda a solicitação |
-| O envio falha no meio | Desfaz o que já tinha ido ao provedor e deixa a solicitação em **Erro**, com o motivo numa faixa vermelha |
+| O provedor recusa o envio | Desfaz o que já tinha ido ao provedor e deixa a solicitação em **Erro**, com o motivo numa faixa vermelha |
 | Todos assinam | Guarda os PDFs assinados na solicitação e, se ela nasceu de um documento ou contrato, registra uma nota no histórico dele |
 
 ## Se der errado
 
 | O que aparece | O que fazer |
 | --- | --- |
-| *Escolha o provedor de assinatura antes de enviar.* | Preencha **Provedor**. Se a lista está vazia, o gestor precisa ligar a [ClickSign](/assinatura-eletronica/conectar-a-clicksign/) ou a [DocuSign](/assinatura-eletronica/conectar-a-docusign/) |
+| A lista de **Provedor** está vazia | O gestor precisa ligar a [ClickSign](/assinatura-eletronica/conectar-a-clicksign/) ou a [DocuSign](/assinatura-eletronica/conectar-a-docusign/) |
 | *Inclua ao menos um documento para assinatura.* · *Inclua ao menos um assinante.* | Preencha as abas **Documentos** e **Assinantes** |
+| *O arquivo … passa de 10 MB.* | Reduza o arquivo ou divida em dois documentos |
+| *O arquivo … não é PDF, JPG ou PNG. Converta para PDF antes de enviar.* | Converta para PDF e anexe de novo |
 | *Informe o prazo para assinatura.* · *O prazo para assinatura já venceu. Escolha uma nova data antes de enviar.* · *O prazo deve ficar entre amanhã e 90 dias a partir de hoje.* | Ajuste o **Prazo** |
 | *O contato … não tem e-mail.* · *O contato … precisa de nome e sobrenome para assinar.* · *O nome do contato … tem números, e o provedor recusa. Corrija o nome no contato antes de enviar.* | Abra o contato, corrija e envie de novo |
 | *O provedor … está desabilitado. Peça à gestão para habilitá-lo ou escolha outro.* | Escolha outro **Provedor** ou fale com o gestor |
 | *As credenciais do provedor … foram recusadas: …* | A conta da imobiliária no provedor precisa ser ligada de novo. Avise o gestor |
 | *Sua imobiliária não tem assinatura eletrônica no plano.* | Fale com o gestor |
 | A solicitação ficou em **Erro** | Leia o motivo na faixa vermelha, corrija e clique em **Enviar para Assinatura** de novo. **Voltar a Rascunho** tira o aviso sem enviar |
-| *Solicitação já enviada não pode ser alterada. Cancele e crie outra.* | Cancele a solicitação e monte uma nova |
+| *O envio não foi concluído e o provedor não respondeu. Confira no painel do provedor se o envelope chegou a ser criado antes de enviar de novo.* | Entre no painel da ClickSign ou da DocuSign antes de reenviar. Se o documento já está lá, os assinantes receberam o convite: reenviar mandaria outro |
+| A solicitação não sai de **Enviando** | O envio travou. Na conferência diária a plataforma passa a solicitação para **Erro** e libera os botões |
+| Não consigo mudar nada depois de enviar | A solicitação enviada fica travada. Cancele e monte uma nova |
 
 ## Caminhos relacionados
 

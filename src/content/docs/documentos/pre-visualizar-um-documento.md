@@ -30,23 +30,29 @@ sidebar:
 4. Confira os dados, as cláusulas e as assinaturas
 5. Algo a ajustar? Botão **Voltar**. A emissão reabre com tudo o que você
    tinha escolhido
-6. Está certo? Botão **Emitir**, ali mesmo na prévia
+6. Está certo? Botão **Emitir**, ali mesmo na prévia. Quem tem acesso à
+   Assinatura Eletrônica também vê **Emitir e assinar**
 
 Para mandar o rascunho a alguém antes de emitir, botão **Baixar PDF**. O
 arquivo é a prévia como está na tela, sem número: não é o documento emitido.
 
 ## Quando falta algum dado
 
-A prévia não exige os dados que a emissão exige. Um dado vazio no cadastro sai
-em branco na prévia, e é assim que você descobre o que falta.
+Um campo vazio no cadastro não impede a prévia: ele sai em branco ou zerado, e
+é assim que você vê o que falta. O que impede a prévia é faltar um cadastro
+inteiro de que o documento depende, como o proprietário do imóvel ou o imóvel
+principal da oportunidade. Aí a plataforma recusa com a mesma mensagem da
+emissão.
 
 Ao clicar em **Emitir**, a plataforma abre **Dados que faltam** com o que está
 vazio. Dali também dá para pré-visualizar:
 
 1. Preencha os dados na lista
 2. Botão **Pré-visualizar**. A prévia sai com o que você digitou
-3. Os dados só são gravados no cadastro quando você clica em **Salvar e
-   emitir**. Se você fechar depois da prévia, nada fica salvo
+3. Na prévia, **Emitir** grava os dados no cadastro e emite. **Voltar** leva à
+   tela inicial da emissão; ao clicar em **Emitir** ali, **Dados que faltam**
+   reabre com o que você já tinha digitado
+4. Se você cancelar depois da prévia, nada fica salvo no cadastro
 
 ## O que a plataforma faz sozinha
 
@@ -61,7 +67,7 @@ vazio. Dali também dá para pré-visualizar:
 | O que aparece | O que fazer |
 | --- | --- |
 | A prévia saiu com um campo em branco ou zerado | O dado está vazio no cadastro. Preencha no cadastro, ou clique em **Emitir** e preencha em **Dados que faltam** |
-| Uma recusa sobre cláusulas ou testemunhas | A prévia confere as mesmas regras da emissão. Veja a tabela de [Emitir um documento](/documentos/emitir-um-documento/) |
+| Uma recusa no lugar da prévia | A prévia confere as mesmas regras da emissão sobre cláusulas, testemunhas e cadastros de que o documento depende (proprietário, imóvel principal, corretor, parcelas). Veja a tabela de [Emitir um documento](/documentos/emitir-um-documento/) |
 | A prévia saiu com um dado errado | O dado está errado no cadastro. **Voltar** → **Cancelar** → corrija no cadastro e abra a emissão de novo |
 | Mandei a prévia e a pessoa quer assinar | A prévia não tem validade. Emita o documento e envie o PDF emitido |
 

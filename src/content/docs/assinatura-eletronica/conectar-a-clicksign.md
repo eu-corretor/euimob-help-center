@@ -46,6 +46,9 @@ sidebar:
 
 Para repetir o teste depois, botão **Testar Conexão**.
 
+A imobiliária tem um provedor ClickSign só. Para passar de teste para
+produção, mude a situação e o token no mesmo cadastro.
+
 ## Teste ou produção
 
 | Situação | O que significa |
@@ -61,7 +64,7 @@ Para repetir o teste depois, botão **Testar Conexão**.
 | Você salva o token | Testa na ClickSign e registra o aviso automático na conta |
 | Alguém assina, recusa ou o prazo vence | Fica sabendo pelo aviso da ClickSign. Uma vez por dia, confere também o que ficou parado |
 | O token é recusado num envio | Marca as credenciais como **Inválidas** e abre uma atividade para a gestão |
-| Você troca o token ou muda entre teste e produção | Trata como outra conta: desfaz o aviso automático da anterior e registra outro no próximo teste |
+| Você troca o token ou muda entre teste e produção | Trata como outra conta: ao salvar, desfaz o aviso automático da anterior, testa o token novo e registra outro aviso |
 
 ## Se der errado
 
@@ -71,6 +74,7 @@ Para repetir o teste depois, botão **Testar Conexão**.
 | **Credenciais** fica **Inválidas** | O token está errado, foi apagado na ClickSign ou é do outro ambiente (teste × produção). Gere outro e cole de novo |
 | **Credenciais** fica **Não verificadas** | A ClickSign não respondeu. O token não foi recusado: espere um pouco → **Testar Conexão** |
 | *Token aceito, mas o aviso automático não foi registrado (…). As assinaturas serão conferidas uma vez por dia.* | Dá para enviar, mas a plataforma demora mais a saber quem assinou. Tente **Testar Conexão** de novo mais tarde |
+| *Esta imobiliária já tem este provedor configurado.* | Já existe um provedor ClickSign. Abra o que existe, em vez de criar outro |
 | *O prazo padrão deve ficar entre 1 e 90 dias.* | Ajuste o **Prazo padrão (dias)** |
 | *Este provedor tem solicitações de assinatura registradas e não pode ser excluído. Use Desabilitar para impedir envios novos.* | Mude a situação para **Desabilitado**, no alto |
 

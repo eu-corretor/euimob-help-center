@@ -2,7 +2,7 @@
 title: "Emitir um documento"
 description: "Como gerar o PDF de uma autorização, ficha, proposta, recibo ou contrato a partir do imóvel, da oportunidade ou do contrato, com os dados do cadastro."
 secao: documentos
-telas: [imoveis, pipeline, contratos-locacao]
+telas: [imoveis, pipeline, contratos-locacao, contacts, documentos-emitidos]
 quem: [corretor, gestor]
 versao_sistema: "19.0-2026.12"
 sidebar:
@@ -71,7 +71,8 @@ A Apresentação do imóvel é a única que não vai para assinatura.
    salvo no cadastro de cada um
 10. Para achar o documento depois: cartão **Documentos**, no alto do imóvel,
    da oportunidade, do contato ou do contrato → abra o documento → **Baixar
-   PDF**
+   PDF**. O aditivo de locação é a exceção: ele não entra no cartão do
+   contrato. Guarde o PDF baixado na emissão
 11. Para colher as assinaturas, siga para
     [Enviar um documento para assinatura](/documentos/enviar-um-documento-para-assinatura/)
 
@@ -85,6 +86,7 @@ A Apresentação do imóvel é a única que não vai para assinatura.
 | Recibo de comissão | Grupo **Pagamento da comissão**: **Data do pagamento** e **Forma de pagamento**, quando a comissão ainda não consta como paga |
 | Autorização de locação | Grupo **Autorização de locação**: **Padrão de contrato de locação**, **Inclui administração** e **Poderes para assinar o contrato de locação**. Em **Garantias aceitas**, as garantias que o proprietário aceita |
 | Ficha cadastral | Grupo **Ficha cadastral**: **Papel** de quem preenche e **Imóvel pretendido** |
+| Aditivo contratual | Grupo **Aditivo**: **Partes que se retiram**, no aditivo de alteração de partes |
 
 Os outros documentos não perguntam nada além do modelo, das cláusulas e das
 testemunhas.
@@ -93,7 +95,8 @@ testemunhas.
 
 | Quando | O que acontece |
 | --- | --- |
-| Você emite | Numera o documento, numa sequência por tipo de documento que recomeça a cada ano, e guarda o PDF. O arquivo também fica no histórico do registro |
+| Você emite | Numera o documento, numa sequência por tipo de documento que recomeça a cada ano, e guarda o PDF. O arquivo também fica no histórico do imóvel, da oportunidade, do contato ou do contrato |
+| Você emite a Ficha de visita com uma **Oportunidade** escolhida | Registra uma visita na oportunidade para cada imóvel da ficha. Imóvel que já tem visita daquela oportunidade no mesmo dia não ganha outra |
 | Você baixa o documento de novo | Entrega o mesmo PDF emitido, mesmo que o cadastro ou o modelo tenham mudado depois |
 | Uma parte é casada | Qualifica o cônjuge e põe o espaço de assinatura dele |
 | Uma cláusula tem situação definida | Só sai quando a situação vale para aquele documento, como a de exclusividade na autorização de venda |
@@ -104,7 +107,16 @@ testemunhas.
 
 | O que aparece | O que fazer |
 | --- | --- |
-| *Preencha no cadastro antes de emitir: …* | Falta um dado que só se preenche na própria tela dele, como o **CRECI** da imobiliária (Configurações → Dados do negócio) ou o CPF de uma das partes. Preencha o que a mensagem lista e emita de novo |
+| *Preencha no cadastro antes de emitir: …* | Falta um dado que não se preenche na emissão. A mensagem diz de quem: o CPF ou CNPJ de uma das partes, no contato dela, ou os dados pessoais do **corretor responsável**, que ele mesmo completa no próprio perfil. Preencha e emita de novo |
+| *Cadastre o proprietário do imóvel antes de emitir a autorização.* | Aba de proprietários do imóvel → inclua o proprietário. Veja [Responsáveis, proprietários e dados internos](/imoveis/responsaveis-proprietarios-e-dados-internos/) |
+| *Cadastre quem assina por …: um contato pessoa física ligado à empresa, de preferência com o tipo Responsável legal.* | Uma das partes é empresa e não tem quem assine por ela. Cadastre a pessoa como contato da empresa |
+| *Defina o imóvel principal da oportunidade: os vendedores são os proprietários dele.* · *Cadastre os proprietários do imóvel principal: são eles os vendedores.* | Na oportunidade, escolha o imóvel principal. No imóvel, cadastre os proprietários |
+| *Defina o corretor da oportunidade: ele assina pela imobiliária.* | Preencha o corretor responsável pela oportunidade |
+| *Defina o contato da oportunidade ou a lista de compradores.* · *Os percentuais dos compradores somam …%. Eles precisam somar 100%.* | Acerte o cliente e os compradores na oportunidade |
+| *Informe até quando a proposta é válida.* | Proposta de compra → preencha **Validade da proposta** |
+| *Cadastre as parcelas do negócio antes de emitir o contrato.* · *O total do pagamento (…) passa do preço (…)* · *O total do pagamento (…) não fecha com o preço (…)* | Contrato de compra e venda → acerte os valores na aba **Fechamento** da oportunidade |
+| *O valor recebido nas faturas de honorários (…) é diferente da comissão do negócio (…). Acerte a comissão ou as faturas antes de emitir o recibo.* | Recibo de comissão → confira a comissão da oportunidade e as [faturas de comissão](/financeiro/faturar-a-comissao/) |
+| *Escolha o padrão de contrato de locação.* · *Marque ao menos uma garantia aceita.* | Autorização de locação → preencha o grupo **Autorização de locação** e marque uma garantia em **Garantias aceitas**. Sem nenhum padrão na lista, o gestor [cadastra um](/locacao/cadastrar-proprietario-e-padroes-de-contrato/) |
 | *Preencha: …* | Ficou linha em branco em **Dados que faltam**. Preencha todas |
 | *Estas cláusulas são obrigatórias e não podem ser retiradas: …* | Marque de novo as cláusulas listadas |
 | *Escolha pelo menos uma cláusula.* | O documento não sai sem cláusula. Marque ao menos uma |

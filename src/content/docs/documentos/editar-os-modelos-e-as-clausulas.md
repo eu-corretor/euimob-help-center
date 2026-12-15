@@ -26,10 +26,12 @@ Cadastros → **Modelos de documento**
 
 | Tela | Modelos |
 | --- | --- |
-| Imóveis → Configuração → **Modelos de documento** | Autorização de venda, Ficha de visita, Autorização de locação |
+| Imóveis → Configuração → **Modelos de documento** | Autorização de venda, Ficha de visita, Autorização de locação, Proposta de compra, Recibo de sinal, Contrato de compra e venda |
 | Locação → Cadastros → **Modelos de documento** | Autorização de locação, Ficha cadastral, Contrato de locação, Aditivo contratual |
 
-A Autorização de locação aparece nas duas telas: é o mesmo modelo.
+A Autorização de locação aparece nas duas telas: é o mesmo modelo. A
+Apresentação do imóvel e o Recibo de comissão não têm cláusulas, por isso não
+têm modelo.
 
 ## Passo a passo: ter o modelo da imobiliária
 
@@ -48,6 +50,10 @@ Para ter um segundo modelo do mesmo documento, abra o modelo da imobiliária →
 botão **Duplicar**. Só um pode ser o **Padrão**; o outro é escolhido no campo
 **Modelo**, na hora de emitir.
 
+Nos modelos de locação aparece o campo **Variante**: a finalidade do contrato
+(residencial, comercial, temporada) ou o tipo do aditivo. Ali o **Padrão** é
+um por variante.
+
 ## Passo a passo: editar as cláusulas
 
 1. No modelo da imobiliária, aba **Cláusulas**
@@ -63,8 +69,8 @@ botão **Duplicar**. Só um pode ser o **Padrão**; o outro é escolhido no camp
 7. Salve o modelo
 
 Mudou de ideia sobre uma cláusula que veio do modelo pronto? Abra a cláusula →
-**Restaurar padrão**. O título, o texto e a situação voltam a ser os do modelo
-da plataforma.
+**Restaurar padrão** → confirme. O título, o texto e a situação voltam a ser
+os do modelo da plataforma.
 
 ## Variáveis: os dados do cadastro dentro do texto
 
@@ -93,16 +99,6 @@ Uma cláusula como *"O imóvel será anunciado por `{{ autorizacao.valor_venda }
 (`{{ moeda_extenso(autorizacao.valor_venda) }}`)"* sai com o valor do cadastro
 do imóvel, em número e por extenso.
 
-## O que ainda não dá para editar
-
-A **Proposta de compra**, o **Recibo de sinal** e o **Contrato de compra e
-venda**, emitidos da oportunidade, saem com o modelo da plataforma: ainda não
-há tela para a imobiliária ter a sua cópia. Na hora de emitir, o gestor pode
-desmarcar cláusulas, mudar a ordem e escrever uma cláusula só para aquele
-documento.
-
-A **Apresentação do imóvel** e o **Recibo de comissão** não têm cláusulas.
-
 ## O que a plataforma faz sozinha
 
 | Quando | O que acontece |
@@ -111,7 +107,7 @@ A **Apresentação do imóvel** e o **Recibo de comissão** não têm cláusulas
 | Você salva uma mudança nas cláusulas | Sobe a **Versão** do modelo |
 | Alguém emite um documento | Usa o modelo **Padrão** da imobiliária. Sem ele, o da plataforma |
 | O modelo muda depois | Os documentos já emitidos continuam com o texto com que foram impressos |
-| O documento é impresso | Numera as cláusulas na ordem em que saem. Uma cláusula que não se aplica àquele documento não deixa buraco na numeração |
+| O documento é impresso | Numera as cláusulas na ordem em que saem. Uma cláusula que não se aplica àquele documento não deixa buraco na numeração. Na Ficha de visita e na Ficha cadastral as cláusulas saem só com o título, sem número |
 
 ## Se der errado
 

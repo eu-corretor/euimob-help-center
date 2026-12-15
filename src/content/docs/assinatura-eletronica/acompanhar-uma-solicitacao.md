@@ -25,20 +25,21 @@ sidebar:
 | Situação | O que significa |
 | --- | --- |
 | **Rascunho** | Ainda não foi enviada. Dá para mudar tudo |
-| **Enviando** | Está a caminho do provedor. Dura alguns instantes |
+| **Enviando** | Está a caminho do provedor. Costuma durar alguns instantes |
 | **Em assinatura** | Os assinantes receberam o convite e ainda falta alguém |
 | **Concluída** | Todos assinaram e os PDFs assinados estão guardados |
 | **Recusada** | Alguém recusou. A solicitação acabou |
 | **Expirada** | O prazo venceu, ou o documento foi encerrado no provedor, com assinatura pendente |
-| **Cancelada** | Alguém da imobiliária cancelou |
-| **Erro** | O envio falhou. Nada chegou aos assinantes |
+| **Cancelada** | Foi cancelada, aqui ou no painel do provedor |
+| **Erro** | O envio falhou. A faixa vermelha traz o motivo e diz se é preciso conferir no painel do provedor antes de enviar de novo |
 
 ## Passo a passo
 
 1. Assinatura Eletrônica → **Documentos para Assinatura**. A coluna
    **Assinaturas** mostra quantos já assinaram
 2. Use os filtros **Minhas**, **Em assinatura**, **Concluídas** e **Com
-   problema** para achar a solicitação
+   problema** para achar a solicitação. Dá para agrupar por **Situação** ou
+   por **Solicitante**
 3. Abra a solicitação → aba **Assinantes**. Cada pessoa aparece como
    **Pendente**, **Assinou** ou **Recusou**, com a data em que assinou
 4. Falta alguém? Botão **Reenviar Convite**. Só quem ainda não assinou recebe
@@ -58,7 +59,7 @@ Se a solicitação nasceu de um documento ou de um contrato, o cartão
 | Alguém assina ou recusa | Atualiza a situação da pessoa e da solicitação. **Conferida em** mostra a última vez em que a plataforma consultou o provedor |
 | O último assinante assina | Baixa os PDFs assinados, marca **Concluída** e registra uma nota com os arquivos no histórico do documento ou contrato de origem |
 | Alguém recusa ou o prazo vence | Marca **Recusada** ou **Expirada** e avisa no histórico da origem |
-| Uma solicitação fica um dia sem notícia | Consulta o provedor por conta própria |
+| Uma solicitação fica um dia sem notícia | Consulta o provedor por conta própria. Se ela estava presa em **Enviando**, passa para **Erro** |
 | Você reenvia o convite | Registra no histórico da solicitação para quem foi |
 
 ## Se der errado
@@ -68,8 +69,7 @@ Se a solicitação nasceu de um documento ou de um contrato, o cartão
 | *O convite acabou de ser reenviado. Aguarde um minuto.* | Espere um minuto entre um reenvio e outro |
 | *Todos os assinantes já assinaram.* | Não há a quem reenviar. A solicitação conclui em seguida |
 | *Não foi possível reenviar o convite. …* | O provedor recusou: a mensagem traz o motivo. Tente de novo mais tarde |
-| *Só quem criou a solicitação ou a gestão de assinatura pode cancelá-la.* | Peça a quem enviou ou ao gestor |
-| *Esta solicitação não pode mais ser cancelada.* | Ela já foi concluída, recusada, expirada ou cancelada |
+| Não vejo **Cancelar Solicitação** | Só quem criou a solicitação ou o gestor da Assinatura Eletrônica cancela, e só enquanto ela está em **Rascunho**, **Erro** ou **Em assinatura** |
 | *Não foi possível cancelar no provedor. …* | O provedor não respondeu ou recusou. Tente de novo mais tarde |
 | *Só é possível excluir solicitações em rascunho ou com erro. As demais foram ao provedor e ficam como registro.* | Use **Cancelar Solicitação** no lugar de excluir |
 | A pessoa diz que assinou e ainda aparece **Pendente** | Na DocuSign, a atualização pode levar até 15 minutos. Na ClickSign costuma ser na hora. Confira de novo em seguida |

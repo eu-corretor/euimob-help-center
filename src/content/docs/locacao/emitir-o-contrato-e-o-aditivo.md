@@ -26,9 +26,9 @@ versao_sistema: "19.0-2026.12"
 1. Abra o contrato → botão **Emitir documento**
 2. **Modelo**: já vem o **Modelo do contrato (PDF)** do contrato. Sem ele, o
    modelo padrão da **Finalidade** (residencial, comercial ou temporada)
-3. **Cláusulas**: desmarque o que não deve sair neste contrato, arraste para
-   mudar a ordem ou adicione uma cláusula só para ele. As obrigatórias não
-   saem
+3. **Cláusulas**: o gestor pode desmarcar o que não deve sair neste contrato,
+   arrastar para mudar a ordem ou adicionar uma cláusula só para ele. As
+   obrigatórias não saem. Para os demais, a lista é só para conferir
 4. **Testemunhas**: marque **Incluir testemunhas** se o contrato vai ter.
    Depois escolha até duas, contatos da imobiliária. Quem é parte do contrato
    não pode ser testemunha. Com a caixa desmarcada, que é como ela vem, o
@@ -55,7 +55,9 @@ versao_sistema: "19.0-2026.12"
    locatário ou fiador que saiu. Ele aparece no termo e assina
 5. **Testemunhas**, **Pré-visualizar** e **Emitir**, como no contrato. Com
    acesso à Assinatura Eletrônica, **Emitir e assinar** já abre a solicitação
-   de assinatura do termo
+   de assinatura do termo. O aditivo emitido não entra no cartão
+   **Documentos** do contrato nem no histórico: guarde o PDF baixado na
+   emissão
 
 ## Os modelos
 
@@ -103,5 +105,6 @@ versao_sistema: "19.0-2026.12"
 | Colher as assinaturas do contrato | [Enviar para assinatura e ativar](/locacao/enviar-para-assinatura-e-ativar/) |
 | Renovar o contrato com novo prazo e valor | [Renovação de contrato](/locacao/renovacao-de-contrato/) |
 | Escolher o modelo que os contratos novos herdam | [Cadastrar proprietário e padrões de contrato](/locacao/cadastrar-proprietario-e-padroes-de-contrato/) |
-| Ver todos os documentos já emitidos | Cartão **Documentos** no alto do contrato |
+| Ver os contratos já emitidos | Cartão **Documentos** no alto do contrato. Os aditivos não aparecem ali |
+| Enviar para assinatura um documento emitido | [Enviar um documento para assinatura](/documentos/enviar-um-documento-para-assinatura/) |
 | Os outros documentos: autorizações, proposta, recibos | [Emitir um documento](/documentos/emitir-um-documento/) |

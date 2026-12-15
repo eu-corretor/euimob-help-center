@@ -2,7 +2,7 @@
 title: "Enviar um documento para assinatura"
 description: "Como mandar para assinatura eletrônica um documento emitido pela plataforma, na hora da emissão ou depois, e quem já vem sugerido para assinar."
 secao: documentos
-telas: [imoveis, pipeline, contratos-locacao]
+telas: [imoveis, pipeline, contratos-locacao, documentos-emitidos]
 quem: [corretor, gestor]
 funcionalidade: assinatura_digital
 versao_sistema: "19.0-2026.12"
@@ -44,6 +44,13 @@ documento** → **Emitir e assinar**
 3. A solicitação abre com o PDF emitido e os assinantes sugeridos. Confira e
    envie
 
+Cada clique em **Emitir e assinar** ou em **Solicitar assinatura** cria uma
+solicitação nova, em **Rascunho**. Se desistir, exclua o rascunho, para ele
+não ficar na lista. O documento emitido continua valendo, com o número dele.
+
+O aditivo de locação não aparece no cartão **Documentos** do contrato: envie
+pelo **Emitir e assinar**, na hora de emitir.
+
 ## Quem já vem sugerido para assinar
 
 A plataforma sugere quem tem espaço de assinatura no documento. Você pode
@@ -66,8 +73,8 @@ eletrônica ali valeria como aceite.
 | --- | --- |
 | Você clica em **Emitir e assinar** | Confere antes se você pode enviar para assinatura. Se não pode, nada é emitido e nenhum número é gasto |
 | A solicitação é criada | Fica ligada ao documento. O cartão **Assinaturas**, no alto do documento, leva a ela |
-| Todos assinam | Registra uma nota com os PDFs assinados no histórico do imóvel, da oportunidade, do contato ou do contrato |
-| Alguém recusa ou o prazo vence | Avisa no mesmo histórico |
+| Todos assinam | Registra uma nota com os PDFs assinados no histórico do imóvel, da oportunidade, do contato ou do contrato. No aditivo de locação não há essa nota: os PDFs assinados ficam só na solicitação |
+| Alguém recusa ou o prazo vence | Avisa no mesmo histórico, com a mesma exceção do aditivo |
 
 ## Se der errado
 

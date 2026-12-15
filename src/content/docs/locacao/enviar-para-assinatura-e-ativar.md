@@ -90,7 +90,10 @@ histórico e clique em **Ativar**.
 | Para quê | Caminho |
 | --- | --- |
 | Ajustar cláusulas, escolher testemunhas ou só gerar o PDF | [Emitir o contrato de locação e o aditivo](/locacao/emitir-o-contrato-e-o-aditivo/) |
-| Ver todas as solicitações, reenviar o convite ou cancelar | [Acompanhar uma solicitação de assinatura](/assinatura-eletronica/acompanhar-uma-solicitacao/) |
+| Ver todas as solicitações de assinatura | Assinatura Eletrônica → Documentos para Assinatura · `/painel/assinatura-eletronica` |
+| Reenviar o convite a quem não assinou | Abra a solicitação → **Reenviar Convite** |
+| A tela da solicitação, passo a passo | [Solicitar a assinatura de um documento](/assinatura-eletronica/solicitar-a-assinatura-de-um-documento/) |
+| As situações, cancelar e baixar o assinado | [Acompanhar uma solicitação de assinatura](/assinatura-eletronica/acompanhar-uma-solicitacao/) |
 | Ligar a conta da imobiliária no provedor | [Conectar a ClickSign](/assinatura-eletronica/conectar-a-clicksign/) ou [Conectar a DocuSign](/assinatura-eletronica/conectar-a-docusign/) |
 | Desistir do contrato antes de ativar | Botão **Cancelar** (só em Rascunho ou Em assinatura). **Voltar para rascunho** desfaz o cancelamento |
 | Mudar o contrato depois de ativo | [Renovação de contrato](/locacao/renovacao-de-contrato/) ou [Rescisão](/locacao/rescisao-e-termo-de-quitacao/) |
