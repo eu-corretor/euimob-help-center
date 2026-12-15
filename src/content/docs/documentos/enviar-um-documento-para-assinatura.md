@@ -31,6 +31,9 @@ documento** → **Emitir e assinar**
    [Emitir um documento](/documentos/emitir-um-documento/)
 2. Botão **Emitir e assinar**, no lugar de **Emitir**. Se faltar algum dado, o
    botão da tela **Dados que faltam** é **Salvar, emitir e assinar**
+
+   ![Tela Emitir documento com o botão Emitir e assinar](/imagens/documentos/enviar-um-documento-para-assinatura-1.png)
+
 3. A plataforma emite o documento e abre a solicitação de assinatura, já com
    o PDF anexado e os assinantes sugeridos
 4. Confira e envie. O passo a passo da solicitação está em
@@ -41,6 +44,9 @@ documento** → **Emitir e assinar**
 1. No imóvel, na oportunidade, no contato ou no contrato, cartão
    **Documentos**, no alto
 2. Abra o documento → botão **Solicitar assinatura**
+
+   ![Documento emitido, com os botões Baixar PDF e Solicitar assinatura](/imagens/documentos/enviar-um-documento-para-assinatura-2.png)
+
 3. A solicitação abre com o PDF emitido e os assinantes sugeridos. Confira e
    envie
 

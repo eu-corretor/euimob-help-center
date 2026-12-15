@@ -37,6 +37,9 @@ sidebar:
 
 1. Assinatura Eletrônica → **Documentos para Assinatura**. A coluna
    **Assinaturas** mostra quantos já assinaram
+
+   ![Lista de solicitações com a coluna Situação](/imagens/assinatura-eletronica/acompanhar-uma-solicitacao-1.png)
+
 2. Use os filtros **Minhas**, **Em assinatura**, **Concluídas** e **Com
    problema** para achar a solicitação. Dá para agrupar por **Situação** ou
    por **Solicitante**

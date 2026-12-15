@@ -35,6 +35,9 @@ sidebar:
    vai de amanhã até 90 dias
 5. Aba **Documentos** → **Adicionar uma linha** → nome e arquivo. Aceita PDF,
    JPG ou PNG, até 10 MB cada. Cada imagem vira um PDF separado
+
+   ![Solicitação em rascunho, com as abas Documentos, Assinantes e Convite](/imagens/assinatura-eletronica/solicitar-a-assinatura-de-um-documento-1.png)
+
 6. Aba **Assinantes** → **Adicionar uma linha** → escolha o **Contato**. Cada
    um precisa ter, no cadastro, e-mail e nome com sobrenome, sem números
 7. Aba **Convite** → ajuste **Assunto** e **Mensagem**, se quiser

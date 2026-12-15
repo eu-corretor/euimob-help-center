@@ -36,8 +36,14 @@ têm modelo.
 ## Passo a passo: ter o modelo da imobiliária
 
 1. Abra a tela de modelos. A lista vem agrupada por **Tipo**
+
+   ![Lista de modelos de documento agrupada por tipo](/imagens/documentos/editar-os-modelos-e-as-clausulas-1.png)
+
 2. Abra o modelo que vem pronto. No alto aparece o aviso *Este é o modelo
    padrão do sistema e não pode ser alterado*
+
+   ![Modelo que vem pronto, com o aviso e o botão Duplicar para editar](/imagens/documentos/editar-os-modelos-e-as-clausulas-2.png)
+
 3. Botão **Duplicar para editar**. A plataforma abre a cópia, com o nome do
    modelo seguido de *(cópia)*
 4. Troque o nome, se quiser
@@ -61,6 +67,9 @@ um por variante.
 2. Arraste pela alça à esquerda para mudar a ordem. É a ordem em que saem no
    documento
 3. Clique numa cláusula para abrir. Edite o **Título** e o texto
+
+   ![Cláusula aberta, com Título, Aparece quando, Obrigatória e Restaurar padrão](/imagens/documentos/editar-os-modelos-e-as-clausulas-3.png)
+
 4. **Aparece quando**: escolha a situação em que a cláusula deve sair, como
    *Autorização com exclusividade*. Sem nada escolhido, ela sai sempre
 5. **Obrigatória**: marcada, a cláusula sai sempre e não pode ser retirada na
@@ -82,6 +91,9 @@ cadastro na hora de emitir.
    `{{ imovel.endereco }}`
 2. A lista do que aquele documento aceita está na aba **Variáveis
    disponíveis** do modelo e embaixo do texto de cada cláusula. Copie de lá
+
+   ![Aba Variáveis disponíveis do modelo](/imagens/documentos/editar-os-modelos-e-as-clausulas-4.png)
+
 3. Valores, datas e áreas saem formatados sozinhos. Para outro formato,
    escreva o formato em volta da variável. A lista mostra, ao lado de cada
    variável, os formatos que ela aceita (*também: …*)

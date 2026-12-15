@@ -48,6 +48,8 @@ A Apresentação do imóvel é a única que não vai para assinatura.
 1. Abra o imóvel ou a oportunidade → menu **Ações**, no alto → **Emitir
    documento**. No contrato de locação, o botão **Emitir documento** fica
    direto no alto
+
+   ![Menu Ações aberto no imóvel, com a opção Emitir documento](/imagens/documentos/emitir-um-documento-1.png)
 2. **Documento**: escolha qual emitir. A lista só traz os que podem ser
    emitidos dali naquele momento
 3. **Modelo**: já vem o modelo padrão da imobiliária. Sem ele, o da
@@ -58,6 +60,8 @@ A Apresentação do imóvel é a única que não vai para assinatura.
    desmarcar o que não deve sair neste documento, arrastar para mudar a ordem
    e adicionar uma cláusula só para ele. As obrigatórias não saem. Para os
    demais, a lista é só para conferir
+
+   ![Tela Emitir documento com o documento, o modelo e a lista de cláusulas](/imagens/documentos/emitir-um-documento-2.png)
 6. **Testemunhas**, nos documentos que perguntam: marque **Incluir
    testemunhas** se o documento vai ter. Depois escolha até duas, entre os
    contatos da imobiliária. Se escolher menos de duas, o espaço que sobra sai
@@ -65,10 +69,14 @@ A Apresentação do imóvel é a única que não vai para assinatura.
    sem testemunhas
 7. Botão **Pré-visualizar** para
    [conferir antes de numerar](/documentos/pre-visualizar-um-documento/)
+
+   ![Pré-visualização do documento, marcado como prévia sem validade](/imagens/documentos/emitir-um-documento-4.png)
 8. Botão **Emitir**. A plataforma numera o documento e baixa o PDF
 9. Se faltar algum dado, abre a tela **Dados que faltam** com o que está
    vazio. Preencha ali mesmo → **Salvar e emitir**. O que você preencher fica
    salvo no cadastro de cada um
+
+   ![Tela Dados que faltam com os dados do proprietário a preencher](/imagens/documentos/emitir-um-documento-3.png)
 10. Para achar o documento depois: cartão **Documentos**, no alto do imóvel,
    da oportunidade, do contato ou do contrato → abra o documento → **Baixar
    PDF**. O aditivo de locação é a exceção: ele não entra no cartão do

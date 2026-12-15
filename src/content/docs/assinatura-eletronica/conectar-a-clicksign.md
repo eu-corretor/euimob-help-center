@@ -43,6 +43,9 @@ sidebar:
    resultado aparece numa faixa
    verde ou vermelha
 8. Confira **Credenciais**: **Válidas** quer dizer que está pronto para enviar
+
+   ![Provedor ClickSign em produção, com a faixa verde e as credenciais válidas](/imagens/assinatura-eletronica/conectar-a-clicksign-1.png)
+
 9. Confira **Aviso automático**: preenchido, a ClickSign avisa a plataforma
    assim que alguém assina
 

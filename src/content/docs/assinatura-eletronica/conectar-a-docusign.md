@@ -34,6 +34,9 @@ sidebar:
 6. Salve. Aparece uma faixa vermelha com *Conecte a conta da imobiliária pelo
    botão Conectar DocuSign.* e **Credenciais** fica **Inválidas**. É o
    esperado: a conta ainda não foi conectada
+
+   ![Provedor DocuSign antes de conectar, com a faixa vermelha e o botão Conectar DocuSign](/imagens/assinatura-eletronica/conectar-a-docusign-1.png)
+
 7. Botão **Conectar DocuSign**. A plataforma leva você à DocuSign
 8. Entre com a conta da imobiliária e autorize os envios. Em **Teste**, use a
    conta de desenvolvedor da DocuSign

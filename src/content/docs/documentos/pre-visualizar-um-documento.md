@@ -27,6 +27,9 @@ sidebar:
    contrato. Veja [Emitir um documento](/documentos/emitir-um-documento/)
 2. Escolha o **Documento**, o **Modelo**, as cláusulas e as testemunhas
 3. Botão **Pré-visualizar**. O PDF abre numa janela própria
+
+   ![Pré-visualização do documento, marcado como prévia sem validade](/imagens/documentos/pre-visualizar-um-documento-1.png)
+
 4. Confira os dados, as cláusulas e as assinaturas
 5. Algo a ajustar? Botão **Voltar**. A emissão reabre com tudo o que você
    tinha escolhido
