@@ -46,7 +46,19 @@ ainda estão sendo escritos.
 15. Créditos de IA: o que consome e o extrato *(em produção)*
 16. [Tirar dúvidas com a Clara](/ia/tirar-duvidas-com-a-clara/)
 
-## 6. Locação (só para quem contratou a Locação)
+## 6. Documentos e assinatura
+
+Os documentos saem com os dados do cadastro. Primeiro as cláusulas da
+imobiliária, depois a conta de assinatura (só para quem contratou a
+Assinatura Eletrônica), por fim a emissão.
+
+- [Editar os modelos e as cláusulas](/documentos/editar-os-modelos-e-as-clausulas/)
+- [Conectar a ClickSign](/assinatura-eletronica/conectar-a-clicksign/) ou
+  [Conectar a DocuSign](/assinatura-eletronica/conectar-a-docusign/)
+- [Emitir um documento](/documentos/emitir-um-documento/)
+- [Enviar um documento para assinatura](/documentos/enviar-um-documento-para-assinatura/)
+
+## 7. Locação (só para quem contratou a Locação)
 
 Na ordem em que uma coisa depende da outra: primeiro as configurações e os
 cadastros, depois o ciclo de um contrato, por fim o fechamento do ano e a
