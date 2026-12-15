@@ -32,9 +32,11 @@ versao_sistema: "19.0-2026.12"
    contrato, com o **Contrato de locação** anexado
 4. Aba **Documentos** → confira o PDF. É o último contrato emitido. Se ainda
    não havia nenhum, ou se algum dado impresso mudou depois da emissão, a
-   plataforma gera um novo no modelo padrão, com as mesmas testemunhas.
-   Cláusulas ajustadas à mão na emissão anterior não se repetem: emita de novo
-   se precisar delas
+   plataforma gera um novo no modelo padrão, com as mesmas testemunhas (ou sem
+   testemunhas, se a emissão anterior saiu sem). Sem nenhuma emissão anterior,
+   o contrato sai com dois espaços de testemunha em branco: para tirá-los ou
+   escolher quem assina, emita antes. Cláusulas ajustadas à mão na emissão
+   anterior não se repetem: emita de novo se precisar delas
 5. Aba **Assinantes** → confira a lista: proprietários, locatário e
    corresponsáveis, cada um com o cônjuge quando casado, o representante legal
    da imobiliária e as testemunhas escolhidas na emissão. Fiadores só entram
@@ -88,8 +90,8 @@ histórico e clique em **Ativar**.
 | Para quê | Caminho |
 | --- | --- |
 | Ajustar cláusulas, escolher testemunhas ou só gerar o PDF | [Emitir o contrato de locação e o aditivo](/locacao/emitir-o-contrato-e-o-aditivo/) |
-| Ver todas as solicitações de assinatura | Assinatura Eletrônica → Documentos para Assinatura · `/painel/assinatura-eletronica` |
-| Reenviar o convite a quem não assinou | Abra a solicitação → **Reenviar Convite** |
+| Ver todas as solicitações, reenviar o convite ou cancelar | [Acompanhar uma solicitação de assinatura](/assinatura-eletronica/acompanhar-uma-solicitacao/) |
+| Ligar a conta da imobiliária no provedor | [Conectar a ClickSign](/assinatura-eletronica/conectar-a-clicksign/) ou [Conectar a DocuSign](/assinatura-eletronica/conectar-a-docusign/) |
 | Desistir do contrato antes de ativar | Botão **Cancelar** (só em Rascunho ou Em assinatura). **Voltar para rascunho** desfaz o cancelamento |
 | Mudar o contrato depois de ativo | [Renovação de contrato](/locacao/renovacao-de-contrato/) ou [Rescisão](/locacao/rescisao-e-termo-de-quitacao/) |
 | A primeira fatura | [Faturas mensais](/locacao/faturas-mensais/) |
