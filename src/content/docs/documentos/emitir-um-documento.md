@@ -81,7 +81,7 @@ A Apresentação do imóvel é a única que não vai para assinatura.
 
 | Documento | O que você informa na emissão |
 | --- | --- |
-| Ficha de visita | Grupo **Visita**: **Cliente**, **Data e hora**, **Corretor**, a **Oportunidade** do cliente, os imóveis visitados e **Observações** |
+| Ficha de visita | Grupo **Visita**: **Cliente**, **Data e hora**, **Corretor**, a **Oportunidade** do cliente (o campo aparece depois de escolher o cliente), os imóveis visitados e **Observações** |
 | Apresentação do imóvel | Grupo **Apresentação**: **Ocultar endereço** e as fotos que entram |
 | Proposta de compra | Grupo **Proposta**: **Validade da proposta** e **Condições especiais** |
 | Recibo de comissão | Grupo **Pagamento da comissão**: **Data do pagamento** e **Forma de pagamento**, quando a comissão ainda não consta como paga |
@@ -114,12 +114,13 @@ testemunhas.
 | *Defina o imóvel principal da oportunidade: os vendedores são os proprietários dele.* · *Cadastre os proprietários do imóvel principal: são eles os vendedores.* | Na oportunidade, escolha o imóvel principal. No imóvel, cadastre os proprietários |
 | *Defina o corretor da oportunidade: ele assina pela imobiliária.* | Preencha o corretor responsável pela oportunidade |
 | *Defina o contato da oportunidade ou a lista de compradores.* · *Os percentuais dos compradores somam …%. Eles precisam somar 100%.* | Acerte o cliente e os compradores na oportunidade |
-| Um campo fica destacado em vermelho e a emissão não segue | É uma pergunta obrigatória do documento, como **Validade da proposta** na proposta de compra ou **Padrão de contrato de locação** na autorização de locação. Preencha e clique de novo |
+| Um campo fica destacado em vermelho, com o aviso *Preencha todos os campos obrigatórios da tela antes de seguir, ou descarte as alterações.* | É uma pergunta obrigatória do documento, como **Validade da proposta** na proposta de compra ou **Padrão de contrato de locação** na autorização de locação. Preencha e clique de novo |
 | *Cadastre as parcelas do negócio antes de emitir o contrato.* · *O total do pagamento (…) passa do preço (…)* · *O total do pagamento (…) não fecha com o preço (…)* | Contrato de compra e venda → acerte os valores na aba **Fechamento** da oportunidade |
 | *O valor recebido nas faturas de honorários (…) é diferente da comissão do negócio (…). Acerte a comissão ou as faturas antes de emitir o recibo.* | Recibo de comissão → confira a comissão da oportunidade e as [faturas de comissão](/financeiro/faturar-a-comissao/) |
 | *Marque ao menos uma garantia aceita.* | Autorização de locação → marque uma garantia em **Garantias aceitas**. Se a lista de **Padrão de contrato de locação** está vazia, o gestor [cadastra um](/locacao/cadastrar-proprietario-e-padroes-de-contrato/) |
 | *Preencha: …* | Ficou linha em branco em **Dados que faltam**. Preencha todas |
 | *Estas cláusulas são obrigatórias e não podem ser retiradas: …* | Uma cláusula obrigatória foi excluída da lista. Escolha o **Modelo** de novo, ou feche e abra a emissão: a lista volta completa |
+| *Há dados nesta lista que o documento não pede. Abra a emissão de novo.* | Você trocou o **Documento** depois de a tela **Dados que faltam** ter aberto. Clique em **Cancelar** e abra a emissão de novo, já com o documento certo |
 | *Escolha pelo menos uma cláusula.* | O documento não sai sem cláusula. Marque ao menos uma |
 | *Cláusula "…": variável inexistente ou indisponível em …* | A cláusula escrita só para este documento usa uma variável que ele não tem. Veja [as variáveis](/documentos/editar-os-modelos-e-as-clausulas/) |
 | *Escolha no máximo 2 testemunhas.* | Deixe só duas |
