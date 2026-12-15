@@ -17,6 +17,7 @@ export const SECTIONS = [
   { directory: "site", label: "Site" },
   { directory: "whatsapp", label: "WhatsApp" },
   { directory: "redes-sociais", label: "Redes Sociais" },
+  { directory: "documentos", label: "Documentos" },
   { directory: "assinatura-eletronica", label: "Assinatura Eletrônica" },
   { directory: "integracoes", label: "Integrações" },
   { directory: "ia", label: "IA" },
