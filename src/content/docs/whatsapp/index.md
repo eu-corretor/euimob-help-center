@@ -4,7 +4,7 @@ description: "As conversas de WhatsApp dentro do sistema, pelo número do própr
 secao: whatsapp
 telas: []
 quem: [corretor, gestor]
-verificado_em: 2026-11-18
+verificado_em: 2026-12-09
 versao_sistema: "19.0-2026.11"
 sidebar:
   order: 0
@@ -20,3 +20,13 @@ normalmente.
 | Para quê | Guia |
 | --- | --- |
 | Ligar o WhatsApp do corretor pelo QR Code e reconectar quando cair | [Conectar o WhatsApp do corretor](/whatsapp/conectar-numero-proprio/) |
+| Decidir se um número desconhecido é cliente ou contato pessoal | [Triagem do WhatsApp do corretor](/whatsapp/triagem/) |
+| Achar, ler e responder as conversas, e usar o painel do contato | [Atender uma conversa de WhatsApp](/whatsapp/atender-uma-conversa/) |
+| Ligar a conversa à oportunidade do cliente ou criar uma nova | [Ligar a conversa a uma oportunidade](/whatsapp/oportunidades-da-conversa/) |
+| Passar o cliente para outro corretor | [Transferir um atendimento](/whatsapp/transferir-atendimento/) |
+| Saber quem enxerga cada conversa e o que o gestor vê | [Quem vê as conversas de WhatsApp](/whatsapp/quem-ve-as-conversas/) |
+| Trazer mensagens recentes que faltaram numa conversa | [Sincronizar uma conversa](/whatsapp/sincronizar-conversa/) |
+| Mandar mensagem a partir de um contato, imóvel ou oportunidade | [Enviar uma mensagem de WhatsApp](/whatsapp/enviar-uma-mensagem/) |
+| Mandar imóveis publicados para o cliente avaliar | [Enviar imóveis numa conversa](/whatsapp/enviar-imoveis-na-conversa/) |
+| Mandar a mesma mensagem para muitos contatos de uma vez | [Enviar uma campanha de WhatsApp](/whatsapp/enviar-campanha/) |
+| Montar textos prontos, como a apresentação do corretor | [Mensagens da equipe](/whatsapp/mensagens-da-equipe/) |
