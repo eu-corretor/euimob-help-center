@@ -119,7 +119,9 @@ pela API. Para testar com segurança:
 - não mude a situação dos condomínios de teste: um condomínio também nasce
   como **Rascunho**, mas, se a integração o gravar como **Publicado**, ele
   aparece no site;
-- marque-os com uma etiqueta, por exemplo "Teste", para achá-los depois;
+- marque os imóveis de teste com uma etiqueta, por exemplo "Teste", para
+  achá-los depois (condomínio não tem etiqueta: use um nome fácil de
+  reconhecer);
 - ao terminar, exclua-os pela tela.
 
 Contatos e oportunidades criados pela API entram direto no CRM e aparecem para
@@ -156,6 +158,6 @@ abra você e repasse o conteúdo.
 
 | Para quê | Onde |
 | --- | --- |
-| Criar o usuário da integração | Configurações → Equipe · [Convidar um usuário](/conta/convidar-um-usuario/) |
+| Criar o usuário da integração | Configurações → Equipe → **Novo** · `/painel/usuarios` |
 | Anunciar nos portais imobiliários | [Enviar imóveis para os portais e receber os leads](/integracoes/portais-imobiliarios/) |
 | Ligar o Eu Imob ao Claude ou ao ChatGPT (outra porta, sem chave de API) | [Conectar o Eu Imob ao seu assistente de IA](/ia/conectar-seu-assistente-de-ia/) |
