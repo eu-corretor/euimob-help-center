@@ -38,6 +38,10 @@ versao_sistema: "19.0-2026.09"
 > **Os papéis não se somam sozinhos.** Gestor não inclui Vendedor. Quem capta e
 > vende precisa das duas caixas marcadas.
 
+Um usuário criado só para ligar outro sistema pela API ocupa uma vaga do
+plano como qualquer outro. Veja
+[Integrar outro sistema pela API](/integracoes/integrar-outro-sistema-pela-api/).
+
 ## Se der errado
 
 | O que aparece | O que fazer |
