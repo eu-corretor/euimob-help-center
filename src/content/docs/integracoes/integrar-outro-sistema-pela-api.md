@@ -9,7 +9,7 @@ sidebar:
   order: 2
 ---
 
-**Caminho:** seu nome no canto superior direito → **Minha conta** → aba **Segurança** → **Add API Key**
+**Caminho:** sua foto no canto superior direito → **Minha conta** → aba **Segurança** → **Add API Key**
 **Quem faz:** gestor, ou o usuário criado só para a integração
 
 > Este guia responde às perguntas que o desenvolvedor de outro sistema (um
@@ -58,26 +58,26 @@ imobiliária.
 | | Usuário só para a integração (recomendado) | Chave na conta do gestor |
 | --- | --- | --- |
 | No histórico | As alterações aparecem com o nome da integração | As alterações aparecem com o seu nome |
-| Para cortar o acesso | Arquive o usuário ou exclua a chave dele | Exclua a chave, sem trocar a sua senha |
+| Para cortar o acesso | Arquive o usuário, ou entre com o login dele e exclua a chave | Exclua a chave, sem trocar a sua senha |
 | Documentação da API | O desenvolvedor entra com esse usuário e lê sozinho | Só você abre, e repassa ao desenvolvedor |
 | Vaga de usuário | **Ocupa uma vaga do seu plano** | Não ocupa |
 
-Para criar o usuário da integração, siga
-[Convidar um usuário](/conta/convidar-um-usuario/) e, no bloco
-**Funcionalidades**, dê a ele qualquer nível em **Imóveis**, **Contatos** e
-**CRM**. Se o plano não tiver vaga livre, use a chave na sua própria conta.
+Para criar o usuário da integração, vá em **Configurações → Equipe → Novo**
+e, no bloco **Funcionalidades**, dê a ele qualquer nível em **Imóveis**,
+**Contatos** e **CRM**. Se o plano não tiver vaga livre, use a chave na sua própria conta.
 
 ### Gerar a chave
 
 Faça estes passos entrando com o usuário que vai ser dono da chave.
 
-1. Clique no seu nome no canto superior direito → **Minha conta**
+1. Clique na sua foto no canto superior direito → **Minha conta**
 2. Abra a aba **Segurança**
 3. Em **Chaves de API**, clique em **Add API Key**
 4. Digite a sua senha e clique em **Confirmar senha**
 5. Em **Nomeie sua chave**, escreva para que ela serve, por exemplo
    "Site da imobiliária". É o único jeito de reconhecer a chave depois
-6. Em **Duração**, escolha por quanto tempo ela vale: **até 1 ano**
+6. Em **Forneça uma duração para a validade da chave**, troque o padrão
+   (**1 Day**) pelo prazo que quiser, até **1 Year** (1 ano)
 7. Clique em **Gerar chave**
 8. Copie a chave que aparece em **Anote a sua chave** e clique em
    **Concluído!**
@@ -100,7 +100,7 @@ Sim, de dois jeitos:
 
 | Como a foto vai | O que acontece |
 | --- | --- |
-| O arquivo da foto, em **base64** | O sistema guarda a foto, aplica a marca d'água da imobiliária e a otimiza depois de gravada |
+| O arquivo da foto, em **base64** | O sistema guarda e otimiza a foto. A marca d'água entra quando o imóvel está com **Inserir Marca d'Água** ligado e a imobiliária tem uma marca configurada; o imóvel criado pela API segue o ajuste **Inserir Marca d'Água por Padrão** |
 | Um **link** para a foto em outro endereço | A foto continua no endereço de origem: o sistema não a baixa e ela não recebe marca d'água |
 
 Não há envio de arquivo comum (formulário com anexo).
@@ -116,6 +116,9 @@ enviado aos portais. Ele só vai ao ar quando alguém o publica, pela tela ou
 pela API. Para testar com segurança:
 
 - não publique os imóveis de teste;
+- não mude a situação dos condomínios de teste: um condomínio também nasce
+  como **Rascunho**, mas, se a integração o gravar como **Publicado**, ele
+  aparece no site;
 - marque-os com uma etiqueta, por exemplo "Teste", para achá-los depois;
 - ao terminar, exclua-os pela tela.
 
@@ -132,7 +135,7 @@ quem desenvolve o outro sistema.
 ## Documentação técnica
 
 Endereços, cadastros, campos, filtros e exemplos prontos de código estão na
-**Documentação da API**. Para abrir: seu nome no canto superior direito →
+**Documentação da API**. Para abrir: sua foto no canto superior direito →
 **Minha conta** → aba **Segurança** → **Documentação da API**, ao lado de
 **Add API Key**.
 
@@ -144,7 +147,7 @@ abra você e repasse o conteúdo.
 
 | O que aparece | O que fazer |
 | --- | --- |
-| O botão **Add API Key** não aparece | O usuário não tem Imóveis, Contatos e CRM. Dê o acesso no bloco **Funcionalidades** do usuário |
+| O botão **Add API Key** não aparece | O usuário não tem Imóveis, Contatos e CRM. Dê o acesso em **Configurações → Equipe**, no bloco **Funcionalidades** do usuário |
 | *A empresa … atingiu o limite de … usuários do plano. Fale com o suporte para contratar assentos adicionais.* | Não há vaga para o usuário da integração. Use a chave na sua conta ou fale com o suporte |
 | O outro sistema recebe *A API externa nao esta disponivel para esta conta.* | O usuário dono da chave perdeu o acesso a Imóveis, Contatos ou CRM. Devolva o acesso ou gere a chave com outro usuário |
 | A integração parou de um dia para o outro | A chave venceu ou foi excluída. Gere uma nova e entregue ao desenvolvedor |
@@ -153,6 +156,6 @@ abra você e repasse o conteúdo.
 
 | Para quê | Onde |
 | --- | --- |
-| Criar o usuário da integração | [Convidar um usuário](/conta/convidar-um-usuario/) |
+| Criar o usuário da integração | Configurações → Equipe · [Convidar um usuário](/conta/convidar-um-usuario/) |
 | Anunciar nos portais imobiliários | [Enviar imóveis para os portais e receber os leads](/integracoes/portais-imobiliarios/) |
 | Ligar o Eu Imob ao Claude ou ao ChatGPT (outra porta, sem chave de API) | [Conectar o Eu Imob ao seu assistente de IA](/ia/conectar-seu-assistente-de-ia/) |
