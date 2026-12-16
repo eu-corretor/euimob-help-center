@@ -29,6 +29,7 @@ leads para o CRM e mantém tudo atualizado de hora em hora.
 | Anunciar nos portais (VivaReal / ZAP, OLX, Chaves na Mão, ImovelWeb, SP Imóveis) e receber os leads no CRM | [Enviar imóveis para os portais e receber os leads](/integracoes/portais-imobiliarios/) |
 | Trazer para o seu sistema os imóveis de DWV, Bloco (antigo Studio 360) ou Órulo | [Aula: trazer imóveis de construtoras](/treinamento/integracoes/trazer-imoveis-de-construtoras/) |
 | Manter um catálogo de imóveis no Facebook com o link do XML | [Aula: criar um catálogo de imóveis no Facebook](/treinamento/integracoes/catalogo-de-imoveis-no-facebook/) |
+| Ligar o seu site ou outro sistema ao Eu Imob pela API | [Integrar outro sistema pela API](/integracoes/integrar-outro-sistema-pela-api/) |
 
 ## Acompanhar as integrações
 
